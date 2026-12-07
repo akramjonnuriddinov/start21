@@ -4,6 +4,7 @@ import { onClickOutside, useDark, useToggle } from "@vueuse/core";
 import { useRoute, useRouter } from "vue-router";
 import {
   BookA,
+  BookOpen,
   CloudOff,
   Flame,
   Gem,
@@ -60,6 +61,15 @@ const TABS = [
     pill: "bg-sun-tint",
   },
   {
+    to: "/destination",
+    label: "B1",
+    icon: BookOpen,
+    match: (p: string) => p.startsWith("/destination"),
+    on: "border-leaf bg-leaf-tint text-leaf-dark",
+    mobile: "text-leaf-dark",
+    pill: "bg-leaf-tint",
+  },
+  {
     to: "/group",
     label: "League",
     icon: Trophy,
@@ -74,7 +84,7 @@ const TABS = [
 const showNav = computed(
   () =>
     !!user.value &&
-    !["lesson", "welcome", "practice", "def-practice"].includes(
+    !["lesson", "welcome", "practice", "def-practice", "b1-practice"].includes(
       String(route.name),
     ),
 );
@@ -196,7 +206,7 @@ async function doLogout() {
       v-if="showNav"
       class="fixed inset-x-0 bottom-0 z-30 border-t-2 border-line bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden"
     >
-      <div class="mx-auto grid max-w-md grid-cols-4 px-1">
+      <div class="mx-auto grid max-w-md grid-cols-5 px-1">
         <RouterLink
           v-for="t in TABS"
           :key="t.to"
@@ -206,7 +216,7 @@ async function doLogout() {
           :aria-current="t.match(route.path) ? 'page' : undefined"
         >
           <span
-            class="grid h-8 w-14 place-items-center rounded-full transition"
+            class="grid h-8 w-12 place-items-center rounded-full transition"
             :class="t.match(route.path) && t.pill"
           >
             <component :is="t.icon" :size="22" :stroke-width="2.5" />

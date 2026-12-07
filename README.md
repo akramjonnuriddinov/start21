@@ -7,6 +7,12 @@ quizzes), XP, streaks and a group league.
 The word bank comes from `src/data/words.json` (topics) and `src/data/definitions.json`
 (Level 4 book: 12 daily words per lesson). Edit those files to change the words.
 
+Destination B1 vocabulary (14 units, 1,170 words, English → Uzbek) lives in
+`src/data/destination.json` and is shown at `/destination`. Each word carries a
+`section` (topic vocabulary, phrasal verbs, prepositional phrases, word
+formation, word patterns); the unit page groups words by it. It was parsed from
+`public/pdf/Destination B1 - o'zbekcha (@new_vocabulary).pdf`.
+
 Listening scripts (Level 4 book) live in `src/data/scripts.json`, keyed by lesson
 number. A lesson shows a collapsible "Listening script" panel when it has one.
 

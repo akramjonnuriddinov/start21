@@ -1,6 +1,7 @@
 import { Bitcoin, Dog, Earth, HeartHandshake, Mountain, Shirt, Sun, UtensilsCrossed } from '@lucide/vue'
 import raw from './words.json'
 import level4 from './definitions.json'
+import b1 from './destination.json'
 
 export interface Word {
   id: string
@@ -9,6 +10,8 @@ export interface Word {
   translationUz: string
   definitionEn: string
   theme: string
+  /** Destination B1: which part of the unit the word is from */
+  section?: string
 }
 
 /** Full class strings so Tailwind can see them. */
@@ -22,7 +25,7 @@ export interface ThemeStyle {
   btn: string
 }
 
-export type ThemeGroup = 'bank' | 'level4'
+export type ThemeGroup = 'bank' | 'level4' | 'b1'
 
 export interface Theme extends ThemeStyle {
   id: string
@@ -31,6 +34,13 @@ export interface Theme extends ThemeStyle {
   group: ThemeGroup
   /** Level 4 book lesson number (shown instead of the icon) */
   lesson?: number
+  /** Destination B1 unit number */
+  unit?: number
+  /** Number shown in the badge instead of the icon, and what it counts */
+  num?: number
+  numLabel?: string
+  /** Uzbek title (Destination B1) */
+  subtitle?: string
   words: Word[]
 }
 
@@ -139,13 +149,38 @@ const LEVEL4: Theme[] = level4.themes.map((t, i) => ({
   title: t.title,
   group: 'level4',
   lesson: t.lesson,
+  num: t.lesson,
+  numLabel: 'Lesson',
   words: t.words.map((w) => ({ ...w, theme: t.id })),
 }))
 
-export const THEMES: Theme[] = [...BANK, ...LEVEL4]
+const B1: Theme[] = b1.themes.map((t, i) => ({
+  ...CYCLE[(i + 3) % CYCLE.length]!,
+  short: `Destination B1 · Unit ${t.unit}`,
+  id: t.id,
+  title: t.title,
+  subtitle: t.titleUz,
+  group: 'b1',
+  unit: t.unit,
+  num: t.unit,
+  numLabel: 'Unit',
+  words: t.words.map((w) => ({ ...w, theme: t.id })),
+}))
+
+/** Destination B1 unit sections, in book order. */
+export const SECTIONS: Record<string, string> = {
+  topic: 'Topic vocabulary',
+  phrasal: 'Phrasal verbs',
+  prep: 'Prepositional phrases',
+  formation: 'Word formation',
+  patterns: 'Word patterns',
+}
+
+export const THEMES: Theme[] = [...BANK, ...LEVEL4, ...B1]
 export const GROUPS: { id: ThemeGroup; title: string; subtitle: string; themes: Theme[] }[] = [
   { id: 'bank', title: 'Topics', subtitle: 'Vocabulary from the reading topics', themes: BANK },
   { id: 'level4', title: 'Level 4 · Daily definitions', subtitle: '12 words to define for each book lesson', themes: LEVEL4 },
+  { id: 'b1', title: 'Destination B1', subtitle: 'Vocabulary units, English → Uzbek', themes: B1 },
 ]
 
 export const ALL_WORDS: Word[] = THEMES.flatMap((t) => t.words)
@@ -154,6 +189,7 @@ export const findTheme = (id: string) => THEMES.find((t) => t.id === id)
 
 /** "noun/verb" → "n / v" style short labels */
 const POS: Record<string, string> = {
+  'phrasal verb': 'phr v',
   noun: 'n',
   verb: 'v',
   adjective: 'adj',
@@ -164,7 +200,7 @@ const POS: Record<string, string> = {
 export function posShort(pos: string) {
   return pos
     .split('/')
-    .map((p) => p.trim().split(' ').map((x) => POS[x] ?? x).join(' '))
+    .map((p) => POS[p.trim()] ?? p.trim().split(' ').map((x) => POS[x] ?? x).join(' '))
     .join(' / ')
 }
 
@@ -190,5 +226,6 @@ export function shuffle<T>(a: T[]): T[] {
   return r
 }
 
-/** Topic words live under /words, Level 4 lessons under /definitions. */
-export const basePath = (t: Pick<Theme, 'group'>) => (t.group === 'level4' ? '/definitions' : '/words')
+/** Topic words live under /words, Level 4 lessons under /definitions, Destination B1 under /destination. */
+const BASE: Record<ThemeGroup, string> = { bank: '/words', level4: '/definitions', b1: '/destination' }
+export const basePath = (t: Pick<Theme, 'group'>) => BASE[t.group]

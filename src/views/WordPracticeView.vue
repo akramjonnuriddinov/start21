@@ -55,7 +55,9 @@ const earned = ref(0)
 const missed = ref<Word[]>([])
 
 function makeQuestion(word: Word, pool: Word[]): Question {
-  const kind: Kind = (['toUz', 'fromUz', 'fromDef'] as const)[Math.floor(Math.random() * 3)]!
+  // Destination B1 words have no English definition: ask by translation only
+  const kinds: Kind[] = word.definitionEn ? ['toUz', 'fromUz', 'fromDef'] : ['toUz', 'fromUz']
+  const kind = kinds[Math.floor(Math.random() * kinds.length)]!
   const text = (w: Word) => (kind === 'toUz' ? w.translationUz : w.term)
   const answer = text(word)
   const others = [...new Set(shuffle(pool.filter((w) => w.id !== word.id)).map(text))].filter((x) => x !== answer)
@@ -174,7 +176,7 @@ useEventListener('keydown', (e: KeyboardEvent) => {
         <span class="mt-2 text-4xl font-black break-words text-ink-strong">{{ card.term }}</span>
         <template v-if="flipped">
           <span class="mt-5 text-2xl font-black" :class="t.text">{{ card.translationUz }}</span>
-          <span class="mt-2 max-w-sm font-semibold text-mute-2">{{ card.definitionEn }}</span>
+          <span v-if="card.definitionEn" class="mt-2 max-w-sm font-semibold text-mute-2">{{ card.definitionEn }}</span>
         </template>
         <span v-else class="mt-6 rounded-xl border-2 border-line px-3 py-1 text-sm text-mute-2 uppercase">Show meaning</span>
       </button>

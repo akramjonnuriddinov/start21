@@ -29,7 +29,7 @@ function toggleKnown() {
         <span v-if="themeLabel" class="text-xs text-mute">· {{ themeLabel }}</span>
       </p>
       <p class="font-extrabold text-plum-dark">{{ word.translationUz }}</p>
-      <p class="text-sm font-semibold text-mute-2">{{ word.definitionEn }}</p>
+      <p v-if="word.definitionEn" class="text-sm font-semibold text-mute-2">{{ word.definitionEn }}</p>
     </div>
     <button
       class="mt-0.5 grid size-10 shrink-0 place-items-center rounded-xl border-2 border-b-4 transition active:translate-y-[2px] active:border-b-2"
