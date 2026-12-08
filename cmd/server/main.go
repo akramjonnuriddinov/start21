@@ -9,6 +9,9 @@ import (
 	"net/http"
 	"os"
 	"os/signal"
+	"path"
+	"path/filepath"
+	"strings"
 	"syscall"
 	"time"
 
@@ -56,7 +59,7 @@ func main() {
 		}
 	}
 	if dir != "" {
-		mux.Handle("GET /", http.FileServer(http.Dir(dir)))
+		mux.Handle("GET /", staticFiles(dir))
 		log.Printf("serving static files from %s", dir)
 	}
 
@@ -77,6 +80,30 @@ func main() {
 	shutdownCtx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
 	defer cancel()
 	_ = srv.Shutdown(shutdownCtx)
+}
+
+// staticFiles serves the built app. The build stamps every file with the same
+// date (1980), so the date can't tell one deploy from the next: if-modified-since
+// would answer 304 and keep a browser on an old index.html whose /assets files
+// are gone. So index.html is always sent fresh, and the hashed /assets files,
+// whose names change with their content, are cached for good.
+func staticFiles(dir string) http.Handler {
+	fs := http.FileServer(http.Dir(dir))
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		switch {
+		case strings.HasPrefix(r.URL.Path, "/assets/"):
+			if _, err := os.Stat(filepath.Join(dir, filepath.FromSlash(path.Clean(r.URL.Path)))); err == nil {
+				w.Header().Set("Cache-Control", "public, max-age=31536000, immutable")
+			} else {
+				w.Header().Set("Cache-Control", "no-store")
+			}
+		case r.URL.Path == "/" || strings.HasSuffix(r.URL.Path, ".html"):
+			r.Header.Del("If-Modified-Since")
+			r.Header.Del("If-None-Match")
+			w.Header().Set("Cache-Control", "no-store")
+		}
+		fs.ServeHTTP(w, r)
+	})
 }
 
 func logRequests(next http.Handler) http.Handler {
