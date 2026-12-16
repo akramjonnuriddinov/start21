@@ -1,7 +1,7 @@
 # echo · listening practice
 
 A listening-practice app for a study group: 20 recordings, an answer sheet per
-lesson, a word bank (235 words in 6 topics, English → Uzbek, with flashcards and
+lesson, a word bank (868 words in 23 topics, English → Uzbek, with flashcards and
 quizzes), XP, streaks and a group league.
 
 The word bank comes from `src/data/words.json` (topics) and `src/data/definitions.json`

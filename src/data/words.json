@@ -4,7 +4,7 @@
   "sourceLanguage": "en",
   "targetLanguage": "uz",
   "translationLocale": "uz-Latn",
-  "description": "Vocabulary collected from eight English-learning themes, with Uzbek translations and short English definitions.",
+  "description": "Vocabulary collected from twenty-three English-learning themes, with Uzbek translations and short English definitions.",
   "themes": [
     {
       "id": "beautiful-natural-places",
@@ -2189,7 +2189,4060 @@
           "definitionEn": "Because of."
         }
       ]
+    },
+    {
+      "id": "canada",
+      "title": "Canada – Fun & Interesting Facts about the \"Great White North\"",
+      "wordCount": 42,
+      "words": [
+        {
+          "id": "canada-001",
+          "term": "Entire",
+          "partOfSpeech": "adjective",
+          "translationUz": "butun; to‘liq",
+          "definitionEn": "Whole, with no part left out."
+        },
+        {
+          "id": "canada-002",
+          "term": "Put together",
+          "partOfSpeech": "phrase",
+          "translationUz": "birgalikda olganda",
+          "definitionEn": "Combined; counted as one."
+        },
+        {
+          "id": "canada-003",
+          "term": "Surprise",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "hayron qoldirmoq; kutilmagan hodisa",
+          "definitionEn": "To make someone feel that something is unexpected."
+        },
+        {
+          "id": "canada-004",
+          "term": "Familiar",
+          "partOfSpeech": "adjective",
+          "translationUz": "tanish",
+          "definitionEn": "Known to you because you have seen or heard it before."
+        },
+        {
+          "id": "canada-005",
+          "term": "Commonly",
+          "partOfSpeech": "adverb",
+          "translationUz": "odatda; ko‘pincha",
+          "definitionEn": "Usually or by most people."
+        },
+        {
+          "id": "canada-006",
+          "term": "Province",
+          "partOfSpeech": "noun",
+          "translationUz": "viloyat; provinsiya",
+          "definitionEn": "A large area of a country with its own local government."
+        },
+        {
+          "id": "canada-007",
+          "term": "Territory",
+          "partOfSpeech": "noun",
+          "translationUz": "hudud",
+          "definitionEn": "An area of land controlled by a country or ruler."
+        },
+        {
+          "id": "canada-008",
+          "term": "Time zone",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "soat mintaqasi",
+          "definitionEn": "An area of the world where the time is the same."
+        },
+        {
+          "id": "canada-009",
+          "term": "Population",
+          "partOfSpeech": "noun",
+          "translationUz": "aholi (soni)",
+          "definitionEn": "The number of people living in a place."
+        },
+        {
+          "id": "canada-010",
+          "term": "Considering",
+          "partOfSpeech": "preposition",
+          "translationUz": "…ni hisobga olganda",
+          "definitionEn": "When you think about a particular fact."
+        },
+        {
+          "id": "canada-011",
+          "term": "Border",
+          "partOfSpeech": "noun",
+          "translationUz": "chegara",
+          "definitionEn": "The line between two countries."
+        },
+        {
+          "id": "canada-012",
+          "term": "Celebrate",
+          "partOfSpeech": "verb",
+          "translationUz": "nishonlamoq",
+          "definitionEn": "To do something special for an important day."
+        },
+        {
+          "id": "canada-013",
+          "term": "Explorer",
+          "partOfSpeech": "noun",
+          "translationUz": "sayyoh; tadqiqotchi",
+          "definitionEn": "A person who travels to find new places."
+        },
+        {
+          "id": "canada-014",
+          "term": "Discover",
+          "partOfSpeech": "verb",
+          "translationUz": "kashf qilmoq",
+          "definitionEn": "To find something for the first time."
+        },
+        {
+          "id": "canada-015",
+          "term": "Indigenous",
+          "partOfSpeech": "adjective",
+          "translationUz": "tub; mahalliy",
+          "definitionEn": "Living in a place from the earliest times."
+        },
+        {
+          "id": "canada-016",
+          "term": "Century",
+          "partOfSpeech": "noun",
+          "translationUz": "asr; yuz yillik",
+          "definitionEn": "A period of one hundred years."
+        },
+        {
+          "id": "canada-017",
+          "term": "Beaver",
+          "partOfSpeech": "noun",
+          "translationUz": "qunduz",
+          "definitionEn": "An animal with a flat tail that builds dams in rivers."
+        },
+        {
+          "id": "canada-018",
+          "term": "Tied to",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "…ga bog‘langan",
+          "definitionEn": "Closely connected with something."
+        },
+        {
+          "id": "canada-019",
+          "term": "Maple syrup",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "zarang siropi",
+          "definitionEn": "A sweet liquid made from the maple tree."
+        },
+        {
+          "id": "canada-020",
+          "term": "Responsible for",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "…ga mas’ul; …ga sababchi",
+          "definitionEn": "Being the one who makes or causes something."
+        },
+        {
+          "id": "canada-021",
+          "term": "Runny",
+          "partOfSpeech": "adjective",
+          "translationUz": "suyuq; oquvchan",
+          "definitionEn": "More liquid than usual."
+        },
+        {
+          "id": "canada-022",
+          "term": "Oatmeal",
+          "partOfSpeech": "noun",
+          "translationUz": "suli bo‘tqasi",
+          "definitionEn": "A hot breakfast food made from oats."
+        },
+        {
+          "id": "canada-023",
+          "term": "Adopt",
+          "partOfSpeech": "verb",
+          "translationUz": "o‘zlashtirmoq; qabul qilmoq",
+          "definitionEn": "To start to use an idea or way of doing something."
+        },
+        {
+          "id": "canada-024",
+          "term": "Robbery",
+          "partOfSpeech": "noun",
+          "translationUz": "talonchilik",
+          "definitionEn": "The crime of stealing from a person or place."
+        },
+        {
+          "id": "canada-025",
+          "term": "Thief",
+          "partOfSpeech": "noun",
+          "translationUz": "o‘g‘ri",
+          "definitionEn": "A person who steals."
+        },
+        {
+          "id": "canada-026",
+          "term": "Worth",
+          "partOfSpeech": "adjective",
+          "translationUz": "qiymatiga ega; arziydigan",
+          "definitionEn": "Having a particular value."
+        },
+        {
+          "id": "canada-027",
+          "term": "Warehouse",
+          "partOfSpeech": "noun",
+          "translationUz": "ombor",
+          "definitionEn": "A large building for storing goods."
+        },
+        {
+          "id": "canada-028",
+          "term": "In charge",
+          "partOfSpeech": "phrase",
+          "translationUz": "mas’ul; boshchilik qiluvchi",
+          "definitionEn": "Having control of or responsibility for something."
+        },
+        {
+          "id": "canada-029",
+          "term": "Fine",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "jarima solmoq; jarima",
+          "definitionEn": "To make someone pay money as a punishment."
+        },
+        {
+          "id": "canada-030",
+          "term": "Face",
+          "partOfSpeech": "verb",
+          "translationUz": "(jazo, qiyinchilikka) duch kelmoq",
+          "definitionEn": "To have to deal with something unpleasant."
+        },
+        {
+          "id": "canada-031",
+          "term": "Currency",
+          "partOfSpeech": "noun",
+          "translationUz": "valyuta; pul birligi",
+          "definitionEn": "The money used in a country."
+        },
+        {
+          "id": "canada-032",
+          "term": "Loon",
+          "partOfSpeech": "noun",
+          "translationUz": "gagara (suv qushi)",
+          "definitionEn": "A water bird similar to a goose or a duck."
+        },
+        {
+          "id": "canada-033",
+          "term": "Temperature",
+          "partOfSpeech": "noun",
+          "translationUz": "harorat",
+          "definitionEn": "A measurement of how hot or cold something is."
+        },
+        {
+          "id": "canada-034",
+          "term": "Coast",
+          "partOfSpeech": "noun",
+          "translationUz": "qirg‘oq; sohil",
+          "definitionEn": "The land next to the sea."
+        },
+        {
+          "id": "canada-035",
+          "term": "Rarely",
+          "partOfSpeech": "adverb",
+          "translationUz": "kamdan-kam",
+          "definitionEn": "Not often."
+        },
+        {
+          "id": "canada-036",
+          "term": "Assign",
+          "partOfSpeech": "verb",
+          "translationUz": "tayinlamoq; biriktirmoq",
+          "definitionEn": "To give something to someone for a particular purpose."
+        },
+        {
+          "id": "canada-037",
+          "term": "North Pole",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "Shimoliy qutb",
+          "definitionEn": "The most northern point of the Earth."
+        },
+        {
+          "id": "canada-038",
+          "term": "Reproduction",
+          "partOfSpeech": "noun",
+          "translationUz": "nusxa; qayta ishlab chiqish",
+          "definitionEn": "A copy of something."
+        },
+        {
+          "id": "canada-039",
+          "term": "Hold the record",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "rekord egasi bo‘lmoq",
+          "definitionEn": "To have the best result ever achieved."
+        },
+        {
+          "id": "canada-040",
+          "term": "Give birth to",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "farzand ko‘rmoq; tug‘moq",
+          "definitionEn": "To produce a baby."
+        },
+        {
+          "id": "canada-041",
+          "term": "Citizen",
+          "partOfSpeech": "noun",
+          "translationUz": "fuqaro",
+          "definitionEn": "A person who legally belongs to a country."
+        },
+        {
+          "id": "canada-042",
+          "term": "Turn into",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "…ga aylantirmoq",
+          "definitionEn": "To change something into something different."
+        }
+      ]
+    },
+    {
+      "id": "south-american-cuisine",
+      "title": "A Guide to South American Cuisine",
+      "wordCount": 42,
+      "words": [
+        {
+          "id": "south-american-cuisine-001",
+          "term": "Cuisine",
+          "partOfSpeech": "noun",
+          "translationUz": "oshxona; milliy taomlar",
+          "definitionEn": "The style of cooking of a country or region."
+        },
+        {
+          "id": "south-american-cuisine-002",
+          "term": "Numerous",
+          "partOfSpeech": "adjective",
+          "translationUz": "ko‘p sonli",
+          "definitionEn": "Many."
+        },
+        {
+          "id": "south-american-cuisine-003",
+          "term": "Attraction",
+          "partOfSpeech": "noun",
+          "translationUz": "diqqatga sazovor joy",
+          "definitionEn": "An interesting place that people want to visit."
+        },
+        {
+          "id": "south-american-cuisine-004",
+          "term": "Diverse",
+          "partOfSpeech": "adjective",
+          "translationUz": "xilma-xil",
+          "definitionEn": "Including many different types."
+        },
+        {
+          "id": "south-american-cuisine-005",
+          "term": "Suited for",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "…ga mos",
+          "definitionEn": "Right for a particular person or purpose."
+        },
+        {
+          "id": "south-american-cuisine-006",
+          "term": "Staple",
+          "partOfSpeech": "noun",
+          "translationUz": "asosiy mahsulot",
+          "definitionEn": "A basic food that people eat very often."
+        },
+        {
+          "id": "south-american-cuisine-007",
+          "term": "Native",
+          "partOfSpeech": "adjective/noun",
+          "translationUz": "mahalliy; tub aholi vakili",
+          "definitionEn": "Born in or coming from a particular place."
+        },
+        {
+          "id": "south-american-cuisine-008",
+          "term": "Cornbread",
+          "partOfSpeech": "noun",
+          "translationUz": "makkajo‘xori noni",
+          "definitionEn": "Bread made from corn flour."
+        },
+        {
+          "id": "south-american-cuisine-009",
+          "term": "Flatbread",
+          "partOfSpeech": "noun",
+          "translationUz": "yupqa yassi non",
+          "definitionEn": "Thin, flat bread."
+        },
+        {
+          "id": "south-american-cuisine-010",
+          "term": "Freeze-dried",
+          "partOfSpeech": "adjective",
+          "translationUz": "muzlatib quritilgan",
+          "definitionEn": "Preserved by freezing and then drying very quickly."
+        },
+        {
+          "id": "south-american-cuisine-011",
+          "term": "Nutritional value",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "ozuqaviy qiymat",
+          "definitionEn": "How much good a food does for your body."
+        },
+        {
+          "id": "south-american-cuisine-012",
+          "term": "Portability",
+          "partOfSpeech": "noun",
+          "translationUz": "olib yurishga qulaylik",
+          "definitionEn": "The quality of being easy to carry."
+        },
+        {
+          "id": "south-american-cuisine-013",
+          "term": "In particular",
+          "partOfSpeech": "phrase",
+          "translationUz": "ayniqsa; xususan",
+          "definitionEn": "Especially."
+        },
+        {
+          "id": "south-american-cuisine-014",
+          "term": "Wheat",
+          "partOfSpeech": "noun",
+          "translationUz": "bug‘doy",
+          "definitionEn": "A plant whose grain is used to make flour."
+        },
+        {
+          "id": "south-american-cuisine-015",
+          "term": "Almond",
+          "partOfSpeech": "noun",
+          "translationUz": "bodom",
+          "definitionEn": "A flat, pale nut with a thin brown skin."
+        },
+        {
+          "id": "south-american-cuisine-016",
+          "term": "Occupying powers",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "bosqinchi davlatlar",
+          "definitionEn": "Countries that take and control another country's land."
+        },
+        {
+          "id": "south-american-cuisine-017",
+          "term": "Slave",
+          "partOfSpeech": "noun",
+          "translationUz": "qul",
+          "definitionEn": "A person who is owned by another and must work for them."
+        },
+        {
+          "id": "south-american-cuisine-018",
+          "term": "Impact on",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "…ga ta’sir",
+          "definitionEn": "A strong effect on something."
+        },
+        {
+          "id": "south-american-cuisine-019",
+          "term": "Derive from",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "…dan kelib chiqmoq",
+          "definitionEn": "To come from or develop from something."
+        },
+        {
+          "id": "south-american-cuisine-020",
+          "term": "Intestines",
+          "partOfSpeech": "noun",
+          "translationUz": "ichaklar",
+          "definitionEn": "The long tubes that carry food out of the stomach."
+        },
+        {
+          "id": "south-american-cuisine-021",
+          "term": "Season",
+          "partOfSpeech": "verb",
+          "translationUz": "ziravor solmoq",
+          "definitionEn": "To add salt, pepper or spices to food."
+        },
+        {
+          "id": "south-american-cuisine-022",
+          "term": "Universally",
+          "partOfSpeech": "adverb",
+          "translationUz": "hamma tomonidan; butun dunyoda",
+          "definitionEn": "By everyone or everywhere."
+        },
+        {
+          "id": "south-american-cuisine-023",
+          "term": "Variation",
+          "partOfSpeech": "noun",
+          "translationUz": "tur; variant",
+          "definitionEn": "A slightly different form of something."
+        },
+        {
+          "id": "south-american-cuisine-024",
+          "term": "Slow-cooked",
+          "partOfSpeech": "adjective",
+          "translationUz": "sekin olovda pishirilgan",
+          "definitionEn": "Cooked for a long time at a low heat."
+        },
+        {
+          "id": "south-american-cuisine-025",
+          "term": "Tripe",
+          "partOfSpeech": "noun",
+          "translationUz": "qorin (taomga ishlatiladigan)",
+          "definitionEn": "The stomach of a cow or pig used as food."
+        },
+        {
+          "id": "south-american-cuisine-026",
+          "term": "Addition",
+          "partOfSpeech": "noun",
+          "translationUz": "qo‘shimcha",
+          "definitionEn": "Something that is added."
+        },
+        {
+          "id": "south-american-cuisine-027",
+          "term": "Main course",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "asosiy taom",
+          "definitionEn": "The largest part of a meal."
+        },
+        {
+          "id": "south-american-cuisine-028",
+          "term": "Stew",
+          "partOfSpeech": "noun",
+          "translationUz": "dimlama",
+          "definitionEn": "Meat, fish or vegetables cooked slowly in liquid."
+        },
+        {
+          "id": "south-american-cuisine-029",
+          "term": "Prawn",
+          "partOfSpeech": "noun",
+          "translationUz": "krevetka",
+          "definitionEn": "A small sea animal with a shell that turns pink when cooked."
+        },
+        {
+          "id": "south-american-cuisine-030",
+          "term": "Spongy",
+          "partOfSpeech": "adjective",
+          "translationUz": "g‘ovak; yumshoq",
+          "definitionEn": "Soft and full of small holes."
+        },
+        {
+          "id": "south-american-cuisine-031",
+          "term": "Cured",
+          "partOfSpeech": "adjective",
+          "translationUz": "tuzlangan (dudlangan, quritilgan)",
+          "definitionEn": "Preserved by salting, drying or smoking."
+        },
+        {
+          "id": "south-american-cuisine-032",
+          "term": "Food poisoning",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "ovqatdan zaharlanish",
+          "definitionEn": "An illness caused by eating bad food."
+        },
+        {
+          "id": "south-american-cuisine-033",
+          "term": "Accompany",
+          "partOfSpeech": "verb",
+          "translationUz": "birga tortilmoq; hamrohlik qilmoq",
+          "definitionEn": "To be served or to go together with something."
+        },
+        {
+          "id": "south-american-cuisine-034",
+          "term": "Fixed price",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "belgilangan narx",
+          "definitionEn": "A price that does not change."
+        },
+        {
+          "id": "south-american-cuisine-035",
+          "term": "Dessert",
+          "partOfSpeech": "noun",
+          "translationUz": "shirinlik; desert",
+          "definitionEn": "Sweet food eaten at the end of a meal."
+        },
+        {
+          "id": "south-american-cuisine-036",
+          "term": "Flavor",
+          "partOfSpeech": "noun",
+          "translationUz": "ta’m; maza",
+          "definitionEn": "The taste of a food or drink."
+        },
+        {
+          "id": "south-american-cuisine-037",
+          "term": "Condensed milk",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "quyultirilgan sut",
+          "definitionEn": "Thick, sweet milk sold in cans."
+        },
+        {
+          "id": "south-american-cuisine-038",
+          "term": "Paste",
+          "partOfSpeech": "noun",
+          "translationUz": "pasta; quyuq massa",
+          "definitionEn": "A soft, wet mixture that is easy to spread."
+        },
+        {
+          "id": "south-american-cuisine-039",
+          "term": "Topping",
+          "partOfSpeech": "noun",
+          "translationUz": "ustiga solinadigan qo‘shimcha",
+          "definitionEn": "A layer of food added to the top of a dish."
+        },
+        {
+          "id": "south-american-cuisine-040",
+          "term": "Squash",
+          "partOfSpeech": "noun",
+          "translationUz": "qovoq",
+          "definitionEn": "A large vegetable with hard skin, like a pumpkin."
+        },
+        {
+          "id": "south-american-cuisine-041",
+          "term": "Deep-fried",
+          "partOfSpeech": "adjective",
+          "translationUz": "ko‘p yog‘da qovurilgan",
+          "definitionEn": "Cooked in a lot of hot oil."
+        },
+        {
+          "id": "south-american-cuisine-042",
+          "term": "Mashed",
+          "partOfSpeech": "adjective",
+          "translationUz": "ezilgan",
+          "definitionEn": "Crushed into a soft mass."
+        }
+      ]
+    },
+    {
+      "id": "afraid-of-flying",
+      "title": "Why You Shouldn't Be Afraid of Flying",
+      "wordCount": 40,
+      "words": [
+        {
+          "id": "afraid-of-flying-001",
+          "term": "Afraid of",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "…dan qo‘rqadigan",
+          "definitionEn": "Feeling fear about something."
+        },
+        {
+          "id": "afraid-of-flying-002",
+          "term": "Far safer",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "ancha xavfsizroq",
+          "definitionEn": "Much less dangerous."
+        },
+        {
+          "id": "afraid-of-flying-003",
+          "term": "Mode of transport",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "transport turi",
+          "definitionEn": "A way of travelling, such as a car or a train."
+        },
+        {
+          "id": "afraid-of-flying-004",
+          "term": "Comfortable",
+          "partOfSpeech": "adjective",
+          "translationUz": "qulay",
+          "definitionEn": "Making you feel relaxed and without pain."
+        },
+        {
+          "id": "afraid-of-flying-005",
+          "term": "In-flight entertainment",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "parvoz vaqtidagi ko‘ngilochar dasturlar",
+          "definitionEn": "Films, music and games offered on a plane."
+        },
+        {
+          "id": "afraid-of-flying-006",
+          "term": "Preferred choice",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "afzal ko‘rilgan tanlov",
+          "definitionEn": "The option that people like best."
+        },
+        {
+          "id": "afraid-of-flying-007",
+          "term": "Journey",
+          "partOfSpeech": "noun",
+          "translationUz": "sayohat; safar",
+          "definitionEn": "A trip from one place to another."
+        },
+        {
+          "id": "afraid-of-flying-008",
+          "term": "Hurtle",
+          "partOfSpeech": "verb",
+          "translationUz": "shiddat bilan uchmoq; yelib bormoq",
+          "definitionEn": "To move very fast."
+        },
+        {
+          "id": "afraid-of-flying-009",
+          "term": "Atmosphere",
+          "partOfSpeech": "noun",
+          "translationUz": "atmosfera",
+          "definitionEn": "The air around the Earth."
+        },
+        {
+          "id": "afraid-of-flying-010",
+          "term": "Intimidating",
+          "partOfSpeech": "adjective",
+          "translationUz": "qo‘rqinchli; cho‘chitadigan",
+          "definitionEn": "Making you feel frightened or less confident."
+        },
+        {
+          "id": "afraid-of-flying-011",
+          "term": "Passenger",
+          "partOfSpeech": "noun",
+          "translationUz": "yo‘lovchi",
+          "definitionEn": "A person travelling in a vehicle but not driving it."
+        },
+        {
+          "id": "afraid-of-flying-012",
+          "term": "Lack",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "yetishmaslik; …siz bo‘lmoq",
+          "definitionEn": "To not have something, or not have enough of it."
+        },
+        {
+          "id": "afraid-of-flying-013",
+          "term": "Place one's trust in",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "…ga ishonch bildirmoq",
+          "definitionEn": "To decide to trust someone."
+        },
+        {
+          "id": "afraid-of-flying-014",
+          "term": "In the hands of",
+          "partOfSpeech": "phrase",
+          "translationUz": "…ning qo‘lida; ixtiyorida",
+          "definitionEn": "Controlled by someone."
+        },
+        {
+          "id": "afraid-of-flying-015",
+          "term": "Remain in control",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "vaziyatni nazoratda saqlamoq",
+          "definitionEn": "To continue to have power over a situation."
+        },
+        {
+          "id": "afraid-of-flying-016",
+          "term": "Compare",
+          "partOfSpeech": "verb",
+          "translationUz": "taqqoslamoq",
+          "definitionEn": "To look at how things are similar or different."
+        },
+        {
+          "id": "afraid-of-flying-017",
+          "term": "Subway",
+          "partOfSpeech": "noun",
+          "translationUz": "metro",
+          "definitionEn": "A railway that runs under the ground."
+        },
+        {
+          "id": "afraid-of-flying-018",
+          "term": "Far lower",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "ancha past",
+          "definitionEn": "Much less in number or level."
+        },
+        {
+          "id": "afraid-of-flying-019",
+          "term": "Commercial",
+          "partOfSpeech": "adjective",
+          "translationUz": "tijorat; tijoriy",
+          "definitionEn": "Connected with business and making money."
+        },
+        {
+          "id": "afraid-of-flying-020",
+          "term": "Aircraft",
+          "partOfSpeech": "noun",
+          "translationUz": "uchish apparati; samolyot",
+          "definitionEn": "A vehicle that can fly."
+        },
+        {
+          "id": "afraid-of-flying-021",
+          "term": "Crash",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "halokat; qulamoq",
+          "definitionEn": "An accident in which a vehicle hits something."
+        },
+        {
+          "id": "afraid-of-flying-022",
+          "term": "Attention",
+          "partOfSpeech": "noun",
+          "translationUz": "e’tibor",
+          "definitionEn": "Interest or notice that people give to something."
+        },
+        {
+          "id": "afraid-of-flying-023",
+          "term": "Rare",
+          "partOfSpeech": "adjective",
+          "translationUz": "kamyob; kam uchraydigan",
+          "definitionEn": "Not happening or seen often."
+        },
+        {
+          "id": "afraid-of-flying-024",
+          "term": "Aviation",
+          "partOfSpeech": "noun",
+          "translationUz": "aviatsiya",
+          "definitionEn": "The business of flying and making planes."
+        },
+        {
+          "id": "afraid-of-flying-025",
+          "term": "Involve",
+          "partOfSpeech": "verb",
+          "translationUz": "o‘z ichiga olmoq; jalb qilmoq",
+          "definitionEn": "To include someone or something."
+        },
+        {
+          "id": "afraid-of-flying-026",
+          "term": "Civilian",
+          "partOfSpeech": "adjective/noun",
+          "translationUz": "fuqarolik (harbiy emas); tinch aholi vakili",
+          "definitionEn": "Not belonging to the army or police."
+        },
+        {
+          "id": "afraid-of-flying-027",
+          "term": "Decline",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "kamaymoq; pasayish",
+          "definitionEn": "To become less or smaller."
+        },
+        {
+          "id": "afraid-of-flying-028",
+          "term": "Reassuring",
+          "partOfSpeech": "adjective",
+          "translationUz": "tinchlantiruvchi; taskin beruvchi",
+          "definitionEn": "Making you feel less worried."
+        },
+        {
+          "id": "afraid-of-flying-029",
+          "term": "Given that",
+          "partOfSpeech": "phrase",
+          "translationUz": "…ni inobatga olsak",
+          "definitionEn": "When you consider a particular fact."
+        },
+        {
+          "id": "afraid-of-flying-030",
+          "term": "Advanced",
+          "partOfSpeech": "adjective",
+          "translationUz": "ilg‘or; rivojlangan",
+          "definitionEn": "Using the newest ideas and technology."
+        },
+        {
+          "id": "afraid-of-flying-031",
+          "term": "Feature",
+          "partOfSpeech": "noun",
+          "translationUz": "xususiyat; jihat",
+          "definitionEn": "An important part or quality of something."
+        },
+        {
+          "id": "afraid-of-flying-032",
+          "term": "Terrorist attack",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "terrorchilik hujumi",
+          "definitionEn": "Violence against people for political reasons."
+        },
+        {
+          "id": "afraid-of-flying-033",
+          "term": "Extremely",
+          "partOfSpeech": "adverb",
+          "translationUz": "nihoyatda; o‘ta",
+          "definitionEn": "Very."
+        },
+        {
+          "id": "afraid-of-flying-034",
+          "term": "Flu",
+          "partOfSpeech": "noun",
+          "translationUz": "gripp",
+          "definitionEn": "A common illness like a very bad cold."
+        },
+        {
+          "id": "afraid-of-flying-035",
+          "term": "Furthermore",
+          "partOfSpeech": "adverb",
+          "translationUz": "bundan tashqari",
+          "definitionEn": "In addition; also."
+        },
+        {
+          "id": "afraid-of-flying-036",
+          "term": "Security",
+          "partOfSpeech": "noun",
+          "translationUz": "xavfsizlik (choralari)",
+          "definitionEn": "Things done to keep people and places safe."
+        },
+        {
+          "id": "afraid-of-flying-037",
+          "term": "Bring down",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "qulatmoq; pastga tushirmoq",
+          "definitionEn": "To make something fall to the ground."
+        },
+        {
+          "id": "afraid-of-flying-038",
+          "term": "When it comes to",
+          "partOfSpeech": "phrase",
+          "translationUz": "…ga kelganda",
+          "definitionEn": "When you are talking about a particular subject."
+        },
+        {
+          "id": "afraid-of-flying-039",
+          "term": "Arguably",
+          "partOfSpeech": "adverb",
+          "translationUz": "aytish mumkinki; bahsli bo‘lsa-da",
+          "definitionEn": "Used to say that something can be shown to be true."
+        },
+        {
+          "id": "afraid-of-flying-040",
+          "term": "Concept",
+          "partOfSpeech": "noun",
+          "translationUz": "tushuncha; g‘oya",
+          "definitionEn": "An idea."
+        }
+      ]
+    },
+    {
+      "id": "olympics-and-thanksgiving",
+      "title": "A Brief History of the Olympics · The Origins and Meaning of Thanksgiving",
+      "wordCount": 42,
+      "words": [
+        {
+          "id": "olympics-and-thanksgiving-001",
+          "term": "Brief",
+          "partOfSpeech": "adjective",
+          "translationUz": "qisqa",
+          "definitionEn": "Short in time or length."
+        },
+        {
+          "id": "olympics-and-thanksgiving-002",
+          "term": "City-state",
+          "partOfSpeech": "noun",
+          "translationUz": "shahar-davlat",
+          "definitionEn": "A city that is also an independent country."
+        },
+        {
+          "id": "olympics-and-thanksgiving-003",
+          "term": "Compete against",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "…ga qarshi bellashmoq",
+          "definitionEn": "To try to beat someone in a contest."
+        },
+        {
+          "id": "olympics-and-thanksgiving-004",
+          "term": "Reputation",
+          "partOfSpeech": "noun",
+          "translationUz": "obro‘; nom",
+          "definitionEn": "The opinion people have about someone or something."
+        },
+        {
+          "id": "olympics-and-thanksgiving-005",
+          "term": "On the line",
+          "partOfSpeech": "phrase",
+          "translationUz": "xavf ostida; garovda",
+          "definitionEn": "At risk of being lost."
+        },
+        {
+          "id": "olympics-and-thanksgiving-006",
+          "term": "Host",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "mezbonlik qilmoq; mezbon",
+          "definitionEn": "To organize an event in your own place."
+        },
+        {
+          "id": "olympics-and-thanksgiving-007",
+          "term": "Cooperation",
+          "partOfSpeech": "noun",
+          "translationUz": "hamkorlik",
+          "definitionEn": "Working together for the same purpose."
+        },
+        {
+          "id": "olympics-and-thanksgiving-008",
+          "term": "Gradually",
+          "partOfSpeech": "adverb",
+          "translationUz": "asta-sekin",
+          "definitionEn": "Slowly, over a period of time."
+        },
+        {
+          "id": "olympics-and-thanksgiving-009",
+          "term": "Vital",
+          "partOfSpeech": "adjective",
+          "translationUz": "hayotiy muhim; zarur",
+          "definitionEn": "Extremely important and necessary."
+        },
+        {
+          "id": "olympics-and-thanksgiving-010",
+          "term": "Maintain",
+          "partOfSpeech": "verb",
+          "translationUz": "saqlab turmoq",
+          "definitionEn": "To make something continue in the same way."
+        },
+        {
+          "id": "olympics-and-thanksgiving-011",
+          "term": "Intensely",
+          "partOfSpeech": "adverb",
+          "translationUz": "shiddat bilan; qattiq",
+          "definitionEn": "In a very strong way."
+        },
+        {
+          "id": "olympics-and-thanksgiving-012",
+          "term": "Colonial",
+          "partOfSpeech": "adjective",
+          "translationUz": "mustamlakachilikka oid",
+          "definitionEn": "Connected with a country that controls another country."
+        },
+        {
+          "id": "olympics-and-thanksgiving-013",
+          "term": "Crumble",
+          "partOfSpeech": "verb",
+          "translationUz": "qulab tushmoq; yemirilmoq",
+          "definitionEn": "To break into pieces or slowly lose power."
+        },
+        {
+          "id": "olympics-and-thanksgiving-014",
+          "term": "Found",
+          "partOfSpeech": "verb",
+          "translationUz": "asos solmoq; tashkil etmoq",
+          "definitionEn": "To start an organization, city or country."
+        },
+        {
+          "id": "olympics-and-thanksgiving-015",
+          "term": "Prove oneself",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "o‘zini ko‘rsatmoq; isbotlamoq",
+          "definitionEn": "To show others how good you are."
+        },
+        {
+          "id": "olympics-and-thanksgiving-016",
+          "term": "Humble beginnings",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "kamtarona boshlanish",
+          "definitionEn": "A simple, poor or small start."
+        },
+        {
+          "id": "olympics-and-thanksgiving-017",
+          "term": "Grand",
+          "partOfSpeech": "adjective",
+          "translationUz": "ulug‘vor; muhtasham",
+          "definitionEn": "Very large and impressive."
+        },
+        {
+          "id": "olympics-and-thanksgiving-018",
+          "term": "Predominantly",
+          "partOfSpeech": "adverb",
+          "translationUz": "asosan; ko‘proq",
+          "definitionEn": "Mostly."
+        },
+        {
+          "id": "olympics-and-thanksgiving-019",
+          "term": "Up-and-coming",
+          "partOfSpeech": "adjective",
+          "translationUz": "rivojlanayotgan; istiqbolli",
+          "definitionEn": "Likely to be successful soon."
+        },
+        {
+          "id": "olympics-and-thanksgiving-020",
+          "term": "Prosperity",
+          "partOfSpeech": "noun",
+          "translationUz": "farovonlik",
+          "definitionEn": "The state of being rich and successful."
+        },
+        {
+          "id": "olympics-and-thanksgiving-021",
+          "term": "Dominate",
+          "partOfSpeech": "verb",
+          "translationUz": "hukmronlik qilmoq; ustun bo‘lmoq",
+          "definitionEn": "To have the most power or success."
+        },
+        {
+          "id": "olympics-and-thanksgiving-022",
+          "term": "Burden",
+          "partOfSpeech": "noun",
+          "translationUz": "yuk; og‘ir mas’uliyat",
+          "definitionEn": "Something difficult that you have to deal with."
+        },
+        {
+          "id": "olympics-and-thanksgiving-023",
+          "term": "Pull out of",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "…dan chiqib ketmoq; voz kechmoq",
+          "definitionEn": "To stop taking part in something."
+        },
+        {
+          "id": "olympics-and-thanksgiving-024",
+          "term": "Bid",
+          "partOfSpeech": "noun",
+          "translationUz": "taklif; nomzodlik uchun ariza",
+          "definitionEn": "An offer or attempt to get something."
+        },
+        {
+          "id": "olympics-and-thanksgiving-025",
+          "term": "Hassle",
+          "partOfSpeech": "noun",
+          "translationUz": "ortiqcha tashvish; janjal",
+          "definitionEn": "Something annoying that takes time and effort."
+        },
+        {
+          "id": "olympics-and-thanksgiving-026",
+          "term": "Meanwhile",
+          "partOfSpeech": "adverb",
+          "translationUz": "shu bilan birga; ayni paytda",
+          "definitionEn": "At the same time."
+        },
+        {
+          "id": "olympics-and-thanksgiving-027",
+          "term": "Setback",
+          "partOfSpeech": "noun",
+          "translationUz": "muvaffaqiyatsizlik; to‘siq",
+          "definitionEn": "A problem that stops or delays progress."
+        },
+        {
+          "id": "olympics-and-thanksgiving-028",
+          "term": "Reform",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "islohot; isloh qilmoq",
+          "definitionEn": "A change that improves a system."
+        },
+        {
+          "id": "olympics-and-thanksgiving-029",
+          "term": "Inevitable",
+          "partOfSpeech": "adjective",
+          "translationUz": "muqarrar",
+          "definitionEn": "Certain to happen and impossible to avoid."
+        },
+        {
+          "id": "olympics-and-thanksgiving-030",
+          "term": "Fireworks",
+          "partOfSpeech": "noun",
+          "translationUz": "mushakbozlik",
+          "definitionEn": "Things that explode with bright colours in the sky."
+        },
+        {
+          "id": "olympics-and-thanksgiving-031",
+          "term": "Blessing",
+          "partOfSpeech": "noun",
+          "translationUz": "ne’mat; baraka",
+          "definitionEn": "Something good that you are thankful for."
+        },
+        {
+          "id": "olympics-and-thanksgiving-032",
+          "term": "Harvest",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "hosil; hosilni yig‘ib olmoq",
+          "definitionEn": "The crops gathered from the fields; to gather crops."
+        },
+        {
+          "id": "olympics-and-thanksgiving-033",
+          "term": "Pilgrim",
+          "partOfSpeech": "noun",
+          "translationUz": "ziyoratchi; piligrim",
+          "definitionEn": "A person who travels for religious reasons; an early English settler in America."
+        },
+        {
+          "id": "olympics-and-thanksgiving-034",
+          "term": "Settler",
+          "partOfSpeech": "noun",
+          "translationUz": "ko‘chib kelgan odam; ko‘chmanchi",
+          "definitionEn": "A person who goes to live in a new place."
+        },
+        {
+          "id": "olympics-and-thanksgiving-035",
+          "term": "Last",
+          "partOfSpeech": "verb",
+          "translationUz": "davom etmoq",
+          "definitionEn": "To continue for a period of time."
+        },
+        {
+          "id": "olympics-and-thanksgiving-036",
+          "term": "Attend",
+          "partOfSpeech": "verb",
+          "translationUz": "qatnashmoq",
+          "definitionEn": "To go to an event or place."
+        },
+        {
+          "id": "olympics-and-thanksgiving-037",
+          "term": "Struggle",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "qiynalmoq; kurash",
+          "definitionEn": "To find it very hard to do something."
+        },
+        {
+          "id": "olympics-and-thanksgiving-038",
+          "term": "Crop",
+          "partOfSpeech": "noun",
+          "translationUz": "ekin",
+          "definitionEn": "A plant grown by farmers for food."
+        },
+        {
+          "id": "olympics-and-thanksgiving-039",
+          "term": "Harsh",
+          "partOfSpeech": "adjective",
+          "translationUz": "qattiq; og‘ir (iqlim)",
+          "definitionEn": "Very cold, difficult or unpleasant."
+        },
+        {
+          "id": "olympics-and-thanksgiving-040",
+          "term": "Survival skills",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "omon qolish ko‘nikmalari",
+          "definitionEn": "The abilities needed to stay alive."
+        },
+        {
+          "id": "olympics-and-thanksgiving-041",
+          "term": "Eel",
+          "partOfSpeech": "noun",
+          "translationUz": "ilonbaliq",
+          "definitionEn": "A long, thin fish that looks like a snake."
+        },
+        {
+          "id": "olympics-and-thanksgiving-042",
+          "term": "Annual",
+          "partOfSpeech": "adjective",
+          "translationUz": "har yilgi; yillik",
+          "definitionEn": "Happening once every year."
+        }
+      ]
+    },
+    {
+      "id": "learning-english-and-europe",
+      "title": "Why Learning English is Essential in Today's Globalised World · 5 Places You Need to Visit in Europe",
+      "wordCount": 44,
+      "words": [
+        {
+          "id": "learning-english-and-europe-001",
+          "term": "Essential",
+          "partOfSpeech": "adjective",
+          "translationUz": "juda zarur",
+          "definitionEn": "Completely necessary."
+        },
+        {
+          "id": "learning-english-and-europe-002",
+          "term": "Widely",
+          "partOfSpeech": "adverb",
+          "translationUz": "keng miqyosda",
+          "definitionEn": "By many people or in many places."
+        },
+        {
+          "id": "learning-english-and-europe-003",
+          "term": "Honour",
+          "partOfSpeech": "noun",
+          "translationUz": "sharaf",
+          "definitionEn": "Something that makes you feel proud."
+        },
+        {
+          "id": "learning-english-and-europe-004",
+          "term": "Massive",
+          "partOfSpeech": "adjective",
+          "translationUz": "ulkan",
+          "definitionEn": "Very large."
+        },
+        {
+          "id": "learning-english-and-europe-005",
+          "term": "Far apart",
+          "partOfSpeech": "adverb phrase",
+          "translationUz": "bir-biridan uzoq",
+          "definitionEn": "With a long distance between."
+        },
+        {
+          "id": "learning-english-and-europe-006",
+          "term": "Trend",
+          "partOfSpeech": "noun",
+          "translationUz": "tendensiya; yo‘nalish",
+          "definitionEn": "A general direction in which things are changing."
+        },
+        {
+          "id": "learning-english-and-europe-007",
+          "term": "Official language",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "rasmiy til",
+          "definitionEn": "The language used by a government or company."
+        },
+        {
+          "id": "learning-english-and-europe-008",
+          "term": "Recruit",
+          "partOfSpeech": "verb",
+          "translationUz": "ishga yollamoq",
+          "definitionEn": "To find new people to work for a company."
+        },
+        {
+          "id": "learning-english-and-europe-009",
+          "term": "Employee",
+          "partOfSpeech": "noun",
+          "translationUz": "xodim",
+          "definitionEn": "A person who is paid to work for someone."
+        },
+        {
+          "id": "learning-english-and-europe-010",
+          "term": "Promotion",
+          "partOfSpeech": "noun",
+          "translationUz": "lavozimda ko‘tarilish",
+          "definitionEn": "A move to a more important job."
+        },
+        {
+          "id": "learning-english-and-europe-011",
+          "term": "Stand out",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "ajralib turmoq",
+          "definitionEn": "To be easy to notice or clearly better."
+        },
+        {
+          "id": "learning-english-and-europe-012",
+          "term": "Sharpen",
+          "partOfSpeech": "verb",
+          "translationUz": "charxlamoq; (ko‘nikmani) oshirmoq",
+          "definitionEn": "To improve a skill or make something sharp."
+        },
+        {
+          "id": "learning-english-and-europe-013",
+          "term": "No matter what",
+          "partOfSpeech": "phrase",
+          "translationUz": "qanday bo‘lishidan qat’i nazar",
+          "definitionEn": "In any situation; it is not important which."
+        },
+        {
+          "id": "learning-english-and-europe-014",
+          "term": "Invaluable",
+          "partOfSpeech": "adjective",
+          "translationUz": "bebaho; qimmatli",
+          "definitionEn": "Extremely useful."
+        },
+        {
+          "id": "learning-english-and-europe-015",
+          "term": "Doubly",
+          "partOfSpeech": "adverb",
+          "translationUz": "ikki barobar; ikki karra",
+          "definitionEn": "Twice as much."
+        },
+        {
+          "id": "learning-english-and-europe-016",
+          "term": "Academic discipline",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "akademik soha",
+          "definitionEn": "A subject studied at university."
+        },
+        {
+          "id": "learning-english-and-europe-017",
+          "term": "Peer-reviewed",
+          "partOfSpeech": "adjective",
+          "translationUz": "ekspertlar tomonidan ko‘rib chiqilgan",
+          "definitionEn": "Checked by other experts before being published."
+        },
+        {
+          "id": "learning-english-and-europe-018",
+          "term": "Colleague",
+          "partOfSpeech": "noun",
+          "translationUz": "hamkasb",
+          "definitionEn": "A person you work with."
+        },
+        {
+          "id": "learning-english-and-europe-019",
+          "term": "Match",
+          "partOfSpeech": "verb",
+          "translationUz": "teng kelmoq; mos kelmoq",
+          "definitionEn": "To be as good as something else."
+        },
+        {
+          "id": "learning-english-and-europe-020",
+          "term": "Fairly likely",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "ehtimoli ancha yuqori",
+          "definitionEn": "Quite probable."
+        },
+        {
+          "id": "learning-english-and-europe-021",
+          "term": "Have no trouble",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "qiynalmaslik",
+          "definitionEn": "To do something easily."
+        },
+        {
+          "id": "learning-english-and-europe-022",
+          "term": "Co-operate",
+          "partOfSpeech": "verb",
+          "translationUz": "hamkorlik qilmoq",
+          "definitionEn": "To work together for the same purpose."
+        },
+        {
+          "id": "learning-english-and-europe-023",
+          "term": "Boundary",
+          "partOfSpeech": "noun",
+          "translationUz": "chegara",
+          "definitionEn": "A line that divides two places."
+        },
+        {
+          "id": "learning-english-and-europe-024",
+          "term": "Sensational",
+          "partOfSpeech": "adjective",
+          "translationUz": "ajoyib; juda zo‘r",
+          "definitionEn": "Extremely good."
+        },
+        {
+          "id": "learning-english-and-europe-025",
+          "term": "Narrow down",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "(tanlovni) toraytirmoq",
+          "definitionEn": "To reduce the number of choices."
+        },
+        {
+          "id": "learning-english-and-europe-026",
+          "term": "Indeed",
+          "partOfSpeech": "adverb",
+          "translationUz": "haqiqatdan ham",
+          "definitionEn": "Really; certainly."
+        },
+        {
+          "id": "learning-english-and-europe-027",
+          "term": "Check out",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "ko‘rib chiqmoq; borib ko‘rmoq",
+          "definitionEn": "To look at or visit something interesting."
+        },
+        {
+          "id": "learning-english-and-europe-028",
+          "term": "Left in ruins",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "vayronaga aylangan holda qolgan",
+          "definitionEn": "Badly damaged and not repaired."
+        },
+        {
+          "id": "learning-english-and-europe-029",
+          "term": "Battle-scarred",
+          "partOfSpeech": "adjective",
+          "translationUz": "jang izlari qolgan",
+          "definitionEn": "Showing damage from war."
+        },
+        {
+          "id": "learning-english-and-europe-030",
+          "term": "Memorial",
+          "partOfSpeech": "noun",
+          "translationUz": "yodgorlik",
+          "definitionEn": "Something built to remember people who died."
+        },
+        {
+          "id": "learning-english-and-europe-031",
+          "term": "Restore",
+          "partOfSpeech": "verb",
+          "translationUz": "ta’mirlab tiklamoq",
+          "definitionEn": "To repair something old so that it looks good again."
+        },
+        {
+          "id": "learning-english-and-europe-032",
+          "term": "History buff",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "tarix ixlosmandi",
+          "definitionEn": "A person who loves and knows a lot about history."
+        },
+        {
+          "id": "learning-english-and-europe-033",
+          "term": "Packed",
+          "partOfSpeech": "adjective",
+          "translationUz": "tirband; tiqilinch",
+          "definitionEn": "Very full of people."
+        },
+        {
+          "id": "learning-english-and-europe-034",
+          "term": "Narrow lane",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "tor ko‘cha",
+          "definitionEn": "A street that is not wide."
+        },
+        {
+          "id": "learning-english-and-europe-035",
+          "term": "Cobblestoned",
+          "partOfSpeech": "adjective",
+          "translationUz": "tosh yotqizilgan",
+          "definitionEn": "Covered with small round stones."
+        },
+        {
+          "id": "learning-english-and-europe-036",
+          "term": "Medieval",
+          "partOfSpeech": "adjective",
+          "translationUz": "o‘rta asrlarga oid",
+          "definitionEn": "From the Middle Ages (about 500–1500)."
+        },
+        {
+          "id": "learning-english-and-europe-037",
+          "term": "Overlook",
+          "partOfSpeech": "verb",
+          "translationUz": "e’tibordan chetda qoldirmoq",
+          "definitionEn": "To fail to notice something or its value."
+        },
+        {
+          "id": "learning-english-and-europe-038",
+          "term": "Tomb",
+          "partOfSpeech": "noun",
+          "translationUz": "maqbara; qabr",
+          "definitionEn": "A large grave, often built of stone."
+        },
+        {
+          "id": "learning-english-and-europe-039",
+          "term": "Stunning",
+          "partOfSpeech": "adjective",
+          "translationUz": "hayratlanarli",
+          "definitionEn": "Extremely beautiful or impressive."
+        },
+        {
+          "id": "learning-english-and-europe-040",
+          "term": "Renowned for",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "…bilan mashhur",
+          "definitionEn": "Famous for something."
+        },
+        {
+          "id": "learning-english-and-europe-041",
+          "term": "Charming",
+          "partOfSpeech": "adjective",
+          "translationUz": "maftunkor; yoqimli",
+          "definitionEn": "Very pleasant and attractive."
+        },
+        {
+          "id": "learning-english-and-europe-042",
+          "term": "Flora",
+          "partOfSpeech": "noun",
+          "translationUz": "o‘simliklar dunyosi",
+          "definitionEn": "All the plants of a particular place."
+        },
+        {
+          "id": "learning-english-and-europe-043",
+          "term": "Lush",
+          "partOfSpeech": "adjective",
+          "translationUz": "yam-yashil",
+          "definitionEn": "Full of healthy green plants."
+        },
+        {
+          "id": "learning-english-and-europe-044",
+          "term": "Broaden the mind",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "dunyoqarashni kengaytirmoq",
+          "definitionEn": "To help you understand other people and ideas."
+        }
+      ]
+    },
+    {
+      "id": "unusual-foods-and-brexit",
+      "title": "10 Unusual Foods People Eat in Europe · What is Brexit and What Does a Leave Vote Mean?",
+      "wordCount": 40,
+      "words": [
+        {
+          "id": "unusual-foods-and-brexit-001",
+          "term": "Gross",
+          "partOfSpeech": "adjective",
+          "translationUz": "jirkanch; ko‘ngilni aynitadigan",
+          "definitionEn": "Very unpleasant or disgusting."
+        },
+        {
+          "id": "unusual-foods-and-brexit-002",
+          "term": "Weird",
+          "partOfSpeech": "adjective",
+          "translationUz": "g‘alati; g‘ayrioddiy",
+          "definitionEn": "Very strange."
+        },
+        {
+          "id": "unusual-foods-and-brexit-003",
+          "term": "Delicacy",
+          "partOfSpeech": "noun",
+          "translationUz": "noyob taom; nozik ne’mat",
+          "definitionEn": "A rare or special food that people enjoy."
+        },
+        {
+          "id": "unusual-foods-and-brexit-004",
+          "term": "Varied",
+          "partOfSpeech": "adjective",
+          "translationUz": "xilma-xil; turli-tuman",
+          "definitionEn": "Including many different types."
+        },
+        {
+          "id": "unusual-foods-and-brexit-005",
+          "term": "Range from … to …",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "…dan …gacha bo‘lmoq",
+          "definitionEn": "To include everything between two limits."
+        },
+        {
+          "id": "unusual-foods-and-brexit-006",
+          "term": "Immense",
+          "partOfSpeech": "adjective",
+          "translationUz": "ulkan; beqiyos",
+          "definitionEn": "Extremely large or great."
+        },
+        {
+          "id": "unusual-foods-and-brexit-007",
+          "term": "Rotten",
+          "partOfSpeech": "adjective",
+          "translationUz": "chirigan; aynigan",
+          "definitionEn": "Too old and spoiled to eat."
+        },
+        {
+          "id": "unusual-foods-and-brexit-008",
+          "term": "Can",
+          "partOfSpeech": "noun",
+          "translationUz": "konserva bankasi",
+          "definitionEn": "A closed metal container for food or drink."
+        },
+        {
+          "id": "unusual-foods-and-brexit-009",
+          "term": "To be fermented",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "bijg‘itilmoq; achitilmoq",
+          "definitionEn": "To be changed chemically by bacteria or yeast, like cheese or wine."
+        },
+        {
+          "id": "unusual-foods-and-brexit-010",
+          "term": "Cuisine",
+          "partOfSpeech": "noun",
+          "translationUz": "oshxona (milliy taomlar); pazandalik",
+          "definitionEn": "The style of cooking of a country or region."
+        },
+        {
+          "id": "unusual-foods-and-brexit-011",
+          "term": "Tender",
+          "partOfSpeech": "adjective",
+          "translationUz": "yumshoq (go‘sht haqida)",
+          "definitionEn": "Soft and easy to cut or chew."
+        },
+        {
+          "id": "unusual-foods-and-brexit-012",
+          "term": "Offal",
+          "partOfSpeech": "noun",
+          "translationUz": "kalla-pocha; ichki a’zolar go‘shti",
+          "definitionEn": "The inside parts of an animal used as food."
+        },
+        {
+          "id": "unusual-foods-and-brexit-013",
+          "term": "Dumpling",
+          "partOfSpeech": "noun",
+          "translationUz": "chuchvara; xamirli taom",
+          "definitionEn": "A small piece of dough, often filled, that is cooked."
+        },
+        {
+          "id": "unusual-foods-and-brexit-014",
+          "term": "Bone marrow",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "suyak iligi; ilik",
+          "definitionEn": "The soft substance inside bones."
+        },
+        {
+          "id": "unusual-foods-and-brexit-015",
+          "term": "Reindeer",
+          "partOfSpeech": "noun",
+          "translationUz": "shimol bug‘usi",
+          "definitionEn": "A large deer with long horns that lives in cold regions."
+        },
+        {
+          "id": "unusual-foods-and-brexit-016",
+          "term": "Lung",
+          "partOfSpeech": "noun",
+          "translationUz": "o‘pka",
+          "definitionEn": "One of the two organs used for breathing."
+        },
+        {
+          "id": "unusual-foods-and-brexit-017",
+          "term": "Basically",
+          "partOfSpeech": "adverb",
+          "translationUz": "asosan; mohiyatan",
+          "definitionEn": "In the most important ways; simply."
+        },
+        {
+          "id": "unusual-foods-and-brexit-018",
+          "term": "Herb",
+          "partOfSpeech": "noun",
+          "translationUz": "ziravor o‘t; ko‘kat",
+          "definitionEn": "A plant used to add taste to food or as medicine."
+        },
+        {
+          "id": "unusual-foods-and-brexit-019",
+          "term": "Well-regarded",
+          "partOfSpeech": "adjective",
+          "translationUz": "obro‘li; yuqori baholanadigan",
+          "definitionEn": "Respected and thought of as good by many people."
+        },
+        {
+          "id": "unusual-foods-and-brexit-020",
+          "term": "Savory",
+          "partOfSpeech": "adjective",
+          "translationUz": "sho‘r (shirin emas); xushta’m",
+          "definitionEn": "Having a salty or spicy taste, not sweet."
+        },
+        {
+          "id": "unusual-foods-and-brexit-021",
+          "term": "Sign up",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "ro‘yxatdan o‘tmoq; yozilmoq",
+          "definitionEn": "To agree to join or take part in something."
+        },
+        {
+          "id": "unusual-foods-and-brexit-022",
+          "term": "Inform",
+          "partOfSpeech": "verb",
+          "translationUz": "xabar bermoq; ma’lum qilmoq",
+          "definitionEn": "To tell someone about something."
+        },
+        {
+          "id": "unusual-foods-and-brexit-023",
+          "term": "Negotiation",
+          "partOfSpeech": "noun",
+          "translationUz": "muzokara",
+          "definitionEn": "A formal discussion to reach an agreement."
+        },
+        {
+          "id": "unusual-foods-and-brexit-024",
+          "term": "Recession",
+          "partOfSpeech": "noun",
+          "translationUz": "iqtisodiy tanazzul",
+          "definitionEn": "A period when a country's economy is doing badly."
+        },
+        {
+          "id": "unusual-foods-and-brexit-025",
+          "term": "Steady",
+          "partOfSpeech": "adjective",
+          "translationUz": "barqaror; bir maromdagi",
+          "definitionEn": "Happening in a slow, regular way without sudden change."
+        },
+        {
+          "id": "unusual-foods-and-brexit-026",
+          "term": "Look for",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "qidirmoq; izlamoq",
+          "definitionEn": "To try to find something."
+        },
+        {
+          "id": "unusual-foods-and-brexit-027",
+          "term": "Strengthen",
+          "partOfSpeech": "verb",
+          "translationUz": "mustahkamlamoq; kuchaytirmoq",
+          "definitionEn": "To make something stronger."
+        },
+        {
+          "id": "unusual-foods-and-brexit-028",
+          "term": "Reciprocal agreement",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "o‘zaro kelishuv",
+          "definitionEn": "A deal in which both sides give each other the same rights."
+        },
+        {
+          "id": "unusual-foods-and-brexit-029",
+          "term": "Employment rights",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "mehnat huquqlari",
+          "definitionEn": "The legal rights that workers have."
+        },
+        {
+          "id": "unusual-foods-and-brexit-030",
+          "term": "Mouthful",
+          "partOfSpeech": "noun",
+          "translationUz": "bir luqma; bir qultum",
+          "definitionEn": "The amount of food or drink you put in your mouth at once."
+        },
+        {
+          "id": "unusual-foods-and-brexit-031",
+          "term": "Smoked",
+          "partOfSpeech": "adjective",
+          "translationUz": "dudlangan",
+          "definitionEn": "Given a special taste by hanging in smoke."
+        },
+        {
+          "id": "unusual-foods-and-brexit-032",
+          "term": "Wrap around",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "atrofiga o‘ramoq",
+          "definitionEn": "To fold or wind something around another thing."
+        },
+        {
+          "id": "unusual-foods-and-brexit-033",
+          "term": "Set in",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "boshlanmoq (va davom etmoq)",
+          "definitionEn": "To begin and seem likely to continue, usually of something bad."
+        },
+        {
+          "id": "unusual-foods-and-brexit-034",
+          "term": "Wheat",
+          "partOfSpeech": "noun",
+          "translationUz": "bug‘doy",
+          "definitionEn": "A plant whose grain is used to make flour."
+        },
+        {
+          "id": "unusual-foods-and-brexit-035",
+          "term": "Stunning",
+          "partOfSpeech": "adjective",
+          "translationUz": "hayratlanarli; nihoyatda go‘zal",
+          "definitionEn": "Extremely beautiful or impressive."
+        },
+        {
+          "id": "unusual-foods-and-brexit-036",
+          "term": "Renowned for",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "…bilan mashhur",
+          "definitionEn": "Famous for something."
+        },
+        {
+          "id": "unusual-foods-and-brexit-037",
+          "term": "Overlook",
+          "partOfSpeech": "verb",
+          "translationUz": "e’tibordan chetda qoldirmoq; (yuqoridan) …ga qaramoq",
+          "definitionEn": "To fail to notice something; to have a view over a place."
+        },
+        {
+          "id": "unusual-foods-and-brexit-038",
+          "term": "Ruins",
+          "partOfSpeech": "noun",
+          "translationUz": "xarobalar; vayronalar",
+          "definitionEn": "The parts of old buildings left after they were destroyed."
+        },
+        {
+          "id": "unusual-foods-and-brexit-039",
+          "term": "Tomb",
+          "partOfSpeech": "noun",
+          "translationUz": "maqbara; qabr",
+          "definitionEn": "A large grave, often built of stone."
+        },
+        {
+          "id": "unusual-foods-and-brexit-040",
+          "term": "Sensational food",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "ajoyib, juda mazali taom",
+          "definitionEn": "Food that is extremely good."
+        }
+      ]
+    },
+    {
+      "id": "history-of-time-and-cats",
+      "title": "The History of Time · The Domestication of Cats",
+      "wordCount": 30,
+      "words": [
+        {
+          "id": "history-of-time-and-cats-001",
+          "term": "Mystery",
+          "partOfSpeech": "noun",
+          "translationUz": "sir; jumboq",
+          "definitionEn": "Something that is difficult to explain or understand."
+        },
+        {
+          "id": "history-of-time-and-cats-002",
+          "term": "Separate",
+          "partOfSpeech": "adjective/verb",
+          "translationUz": "alohida; ajratmoq",
+          "definitionEn": "Not joined to something else; to divide into parts."
+        },
+        {
+          "id": "history-of-time-and-cats-003",
+          "term": "Eclipse",
+          "partOfSpeech": "noun",
+          "translationUz": "(quyosh yoki oy) tutilishi",
+          "definitionEn": "A time when the sun or moon is hidden by a shadow or another body."
+        },
+        {
+          "id": "history-of-time-and-cats-004",
+          "term": "Evenly",
+          "partOfSpeech": "adverb",
+          "translationUz": "teng ravishda; bir tekis",
+          "definitionEn": "In equal amounts or parts."
+        },
+        {
+          "id": "history-of-time-and-cats-005",
+          "term": "Sink",
+          "partOfSpeech": "verb",
+          "translationUz": "cho‘kmoq; botmoq",
+          "definitionEn": "To go down below the surface of water."
+        },
+        {
+          "id": "history-of-time-and-cats-006",
+          "term": "Disappearance",
+          "partOfSpeech": "noun",
+          "translationUz": "g‘oyib bo‘lish; yo‘qolish",
+          "definitionEn": "The fact of no longer being seen or existing."
+        },
+        {
+          "id": "history-of-time-and-cats-007",
+          "term": "Unfailing",
+          "partOfSpeech": "adjective",
+          "translationUz": "doimiy; hech qachon pand bermaydigan",
+          "definitionEn": "Always present or working; never stopping."
+        },
+        {
+          "id": "history-of-time-and-cats-008",
+          "term": "Tribe",
+          "partOfSpeech": "noun",
+          "translationUz": "qabila",
+          "definitionEn": "A group of people with the same language and customs."
+        },
+        {
+          "id": "history-of-time-and-cats-009",
+          "term": "Domestication",
+          "partOfSpeech": "noun",
+          "translationUz": "xonakilashtirish",
+          "definitionEn": "The process of making wild animals live with and help people."
+        },
+        {
+          "id": "history-of-time-and-cats-010",
+          "term": "Occur",
+          "partOfSpeech": "verb",
+          "translationUz": "sodir bo‘lmoq; yuz bermoq",
+          "definitionEn": "To happen."
+        },
+        {
+          "id": "history-of-time-and-cats-011",
+          "term": "Capture",
+          "partOfSpeech": "verb",
+          "translationUz": "tutib olmoq; qo‘lga olmoq",
+          "definitionEn": "To catch a person or animal and keep them."
+        },
+        {
+          "id": "history-of-time-and-cats-012",
+          "term": "Tame",
+          "partOfSpeech": "verb/adjective",
+          "translationUz": "qo‘lga o‘rgatmoq; qo‘lga o‘rgatilgan",
+          "definitionEn": "To make a wild animal calm with people; not wild."
+        },
+        {
+          "id": "history-of-time-and-cats-013",
+          "term": "Offspring",
+          "partOfSpeech": "noun",
+          "translationUz": "avlod; bola (hayvon bolasi)",
+          "definitionEn": "The young of a person or animal."
+        },
+        {
+          "id": "history-of-time-and-cats-014",
+          "term": "Dependent upon",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "…ga qaram; …ga bog‘liq",
+          "definitionEn": "Needing something or someone in order to live or succeed."
+        },
+        {
+          "id": "history-of-time-and-cats-015",
+          "term": "Eventually",
+          "partOfSpeech": "adverb",
+          "translationUz": "oxir-oqibat; nihoyat",
+          "definitionEn": "In the end, after a long time."
+        },
+        {
+          "id": "history-of-time-and-cats-016",
+          "term": "Instinct",
+          "partOfSpeech": "noun",
+          "translationUz": "instinkt; tug‘ma sezgi",
+          "definitionEn": "A natural behaviour that is not learned."
+        },
+        {
+          "id": "history-of-time-and-cats-017",
+          "term": "Survival skills",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "omon qolish ko‘nikmalari",
+          "definitionEn": "The abilities needed to stay alive."
+        },
+        {
+          "id": "history-of-time-and-cats-018",
+          "term": "Incomplete",
+          "partOfSpeech": "adjective",
+          "translationUz": "to‘liq bo‘lmagan; tugallanmagan",
+          "definitionEn": "Not finished, or missing a part."
+        },
+        {
+          "id": "history-of-time-and-cats-019",
+          "term": "Hang around",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "aylanib yurmoq; vaqt o‘tkazmoq",
+          "definitionEn": "To stay in a place, often doing very little."
+        },
+        {
+          "id": "history-of-time-and-cats-020",
+          "term": "Settlement",
+          "partOfSpeech": "noun",
+          "translationUz": "aholi punkti; manzilgoh",
+          "definitionEn": "A place where people come to live."
+        },
+        {
+          "id": "history-of-time-and-cats-021",
+          "term": "Garbage",
+          "partOfSpeech": "noun",
+          "translationUz": "axlat; chiqindi",
+          "definitionEn": "Waste food, paper and other things thrown away."
+        },
+        {
+          "id": "history-of-time-and-cats-022",
+          "term": "Crop",
+          "partOfSpeech": "noun",
+          "translationUz": "ekin; hosil",
+          "definitionEn": "A plant grown by farmers for food."
+        },
+        {
+          "id": "history-of-time-and-cats-023",
+          "term": "Presence",
+          "partOfSpeech": "noun",
+          "translationUz": "mavjudlik; hozir bo‘lish",
+          "definitionEn": "The fact of being in a place."
+        },
+        {
+          "id": "history-of-time-and-cats-024",
+          "term": "Fearful",
+          "partOfSpeech": "adjective",
+          "translationUz": "qo‘rqqan; hadiksiragan",
+          "definitionEn": "Afraid of something."
+        },
+        {
+          "id": "history-of-time-and-cats-025",
+          "term": "Tolerate",
+          "partOfSpeech": "verb",
+          "translationUz": "chidamoq; toqat qilmoq",
+          "definitionEn": "To accept something even if you do not like it."
+        },
+        {
+          "id": "history-of-time-and-cats-026",
+          "term": "Triumph",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "g‘alaba; zafar qozonmoq",
+          "definitionEn": "A great victory or success; to win."
+        },
+        {
+          "id": "history-of-time-and-cats-027",
+          "term": "At first glance",
+          "partOfSpeech": "phrase",
+          "translationUz": "bir qarashda",
+          "definitionEn": "When you see something for the first time, before thinking carefully."
+        },
+        {
+          "id": "history-of-time-and-cats-028",
+          "term": "Feast",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "ziyofat; to‘yib yemoq",
+          "definitionEn": "A large special meal; to eat a lot with pleasure."
+        },
+        {
+          "id": "history-of-time-and-cats-029",
+          "term": "Seek out",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "qidirib topmoq",
+          "definitionEn": "To look for something until you find it."
+        },
+        {
+          "id": "history-of-time-and-cats-030",
+          "term": "Acquire",
+          "partOfSpeech": "verb",
+          "translationUz": "ega bo‘lmoq; o‘zlashtirmoq",
+          "definitionEn": "To get or gain something."
+        }
+      ]
+    },
+    {
+      "id": "farmers-using-ai-and-warning-labels",
+      "title": "High Tech, High Yields? Kenyan Farmers Deploying AI · Hard-Hitting Warning Labels on Everyday Food",
+      "wordCount": 40,
+      "words": [
+        {
+          "id": "farmers-using-ai-and-warning-labels-001",
+          "term": "Increasingly",
+          "partOfSpeech": "adverb",
+          "translationUz": "tobora; borgan sari",
+          "definitionEn": "More and more."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-002",
+          "term": "Small-scale",
+          "partOfSpeech": "adjective",
+          "translationUz": "kichik hajmdagi; kichik ko‘lamli",
+          "definitionEn": "Limited in size or amount."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-003",
+          "term": "Fertilizer",
+          "partOfSpeech": "noun",
+          "translationUz": "o‘g‘it",
+          "definitionEn": "A substance put on soil to help plants grow."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-004",
+          "term": "Pest",
+          "partOfSpeech": "noun",
+          "translationUz": "zararkunanda",
+          "definitionEn": "An insect or animal that damages crops."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-005",
+          "term": "Technical",
+          "partOfSpeech": "adjective",
+          "translationUz": "texnik",
+          "definitionEn": "Connected with practical skills, machines or technology."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-006",
+          "term": "Know-how",
+          "partOfSpeech": "noun",
+          "translationUz": "amaliy bilim; tajriba",
+          "definitionEn": "The practical knowledge and skill to do something."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-007",
+          "term": "Recommendation",
+          "partOfSpeech": "noun",
+          "translationUz": "tavsiya",
+          "definitionEn": "Advice about what is best to do."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-008",
+          "term": "Harvest",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "hosil; hosilni yig‘ib olmoq",
+          "definitionEn": "The crops gathered from the fields; to gather crops."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-009",
+          "term": "Productivity",
+          "partOfSpeech": "noun",
+          "translationUz": "unumdorlik; hosildorlik",
+          "definitionEn": "The rate at which goods or crops are produced."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-010",
+          "term": "Determine",
+          "partOfSpeech": "verb",
+          "translationUz": "aniqlamoq; belgilamoq",
+          "definitionEn": "To find out or decide something."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-011",
+          "term": "Identify",
+          "partOfSpeech": "verb",
+          "translationUz": "tanib olmoq; kimligini yoki nimaligini aniqlamoq",
+          "definitionEn": "To recognize and say who or what something is."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-012",
+          "term": "Maize",
+          "partOfSpeech": "noun",
+          "translationUz": "makkajo‘xori",
+          "definitionEn": "A tall plant with yellow grains; corn."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-013",
+          "term": "Neighboring",
+          "partOfSpeech": "adjective",
+          "translationUz": "qo‘shni; yon atrofdagi",
+          "definitionEn": "Next to or near a place."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-014",
+          "term": "Plot",
+          "partOfSpeech": "noun",
+          "translationUz": "yer uchastkasi; tomorqa",
+          "definitionEn": "A small piece of land used for growing or building."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-015",
+          "term": "Humidity",
+          "partOfSpeech": "noun",
+          "translationUz": "havo namligi",
+          "definitionEn": "The amount of water in the air."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-016",
+          "term": "Game changer",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "vaziyatni tubdan o‘zgartiruvchi narsa",
+          "definitionEn": "Something that completely changes how things are done."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-017",
+          "term": "Moisture",
+          "partOfSpeech": "noun",
+          "translationUz": "nam; namlik",
+          "definitionEn": "Small drops of water in the soil, air or on a surface."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-018",
+          "term": "Greenhouse",
+          "partOfSpeech": "noun",
+          "translationUz": "issiqxona",
+          "definitionEn": "A glass building for growing plants."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-019",
+          "term": "Supply",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "ta’minot; ta’minlamoq",
+          "definitionEn": "An amount of something that can be used; to provide something."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-020",
+          "term": "Hard-hitting",
+          "partOfSpeech": "adjective",
+          "translationUz": "keskin; ta’sirchan",
+          "definitionEn": "Criticizing something in a strong, direct way."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-021",
+          "term": "Salty",
+          "partOfSpeech": "adjective",
+          "translationUz": "sho‘r",
+          "definitionEn": "Containing or tasting of salt."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-022",
+          "term": "Junk food",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "zararli (foydasiz) taom; fastfud",
+          "definitionEn": "Food that is quick to eat but bad for your health."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-023",
+          "term": "Sponsorship",
+          "partOfSpeech": "noun",
+          "translationUz": "homiylik",
+          "definitionEn": "Money given to support an event or person, often for advertising."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-024",
+          "term": "Measure",
+          "partOfSpeech": "noun",
+          "translationUz": "chora; tadbir",
+          "definitionEn": "An official action taken to deal with a problem."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-025",
+          "term": "Prematurely",
+          "partOfSpeech": "adverb",
+          "translationUz": "bevaqt; muddatidan oldin",
+          "definitionEn": "Too early; before the right time."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-026",
+          "term": "Stroke",
+          "partOfSpeech": "noun",
+          "translationUz": "insult",
+          "definitionEn": "A sudden illness when blood stops reaching part of the brain."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-027",
+          "term": "Propose",
+          "partOfSpeech": "verb",
+          "translationUz": "taklif qilmoq; ilgari surmoq",
+          "definitionEn": "To suggest a plan or idea."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-028",
+          "term": "Tackle",
+          "partOfSpeech": "verb",
+          "translationUz": "(muammoni) hal qilishga kirishmoq; kurashmoq",
+          "definitionEn": "To try to deal with a difficult problem."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-029",
+          "term": "Charity",
+          "partOfSpeech": "noun",
+          "translationUz": "xayriya tashkiloti; xayriya",
+          "definitionEn": "An organization that helps people in need."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-030",
+          "term": "Billboard",
+          "partOfSpeech": "noun",
+          "translationUz": "reklama taxtasi; bilbord",
+          "definitionEn": "A very large board for advertisements by a road."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-031",
+          "term": "Minister",
+          "partOfSpeech": "noun",
+          "translationUz": "vazir",
+          "definitionEn": "A person in charge of a government department."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-032",
+          "term": "Alert",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "ogohlantirmoq; ogohlantirish",
+          "definitionEn": "To warn someone about a danger or problem."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-033",
+          "term": "Mandatory",
+          "partOfSpeech": "adjective",
+          "translationUz": "majburiy",
+          "definitionEn": "That must be done because of a rule or law."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-034",
+          "term": "Prohibit",
+          "partOfSpeech": "verb",
+          "translationUz": "taqiqlamoq",
+          "definitionEn": "To officially say that something is not allowed."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-035",
+          "term": "Bold solution",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "dadil yechim",
+          "definitionEn": "A brave and new way to solve a problem."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-036",
+          "term": "Strict",
+          "partOfSpeech": "adjective",
+          "translationUz": "qat’iy; qattiqqo‘l",
+          "definitionEn": "That must be obeyed exactly."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-037",
+          "term": "Deceptive",
+          "partOfSpeech": "adjective",
+          "translationUz": "aldamchi",
+          "definitionEn": "Making you believe something that is not true."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-038",
+          "term": "Misleading",
+          "partOfSpeech": "adjective",
+          "translationUz": "chalg‘ituvchi",
+          "definitionEn": "Giving the wrong idea about something."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-039",
+          "term": "Take action",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "chora ko‘rmoq; harakat qilmoq",
+          "definitionEn": "To do something to deal with a problem."
+        },
+        {
+          "id": "farmers-using-ai-and-warning-labels-040",
+          "term": "Ill-health",
+          "partOfSpeech": "noun",
+          "translationUz": "sog‘lig‘i yomonlik; kasalmandlik",
+          "definitionEn": "The state of being unwell."
+        }
+      ]
+    },
+    {
+      "id": "deep-ocean",
+      "title": "The Secrets of the Deep Ocean",
+      "wordCount": 14,
+      "words": [
+        {
+          "id": "deep-ocean-001",
+          "term": "Glowing",
+          "partOfSpeech": "adjective",
+          "translationUz": "nur sochuvchi; yaltiragan",
+          "definitionEn": "Giving off a soft, steady light."
+        },
+        {
+          "id": "deep-ocean-002",
+          "term": "Stretch around",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "atrofini qamrab cho‘zilmoq",
+          "definitionEn": "To spread all the way around something."
+        },
+        {
+          "id": "deep-ocean-003",
+          "term": "Uncover",
+          "partOfSpeech": "verb",
+          "translationUz": "ochmoq; fosh qilmoq",
+          "definitionEn": "To discover something that was hidden or secret."
+        },
+        {
+          "id": "deep-ocean-004",
+          "term": "Advancement",
+          "partOfSpeech": "noun",
+          "translationUz": "taraqqiyot; yutuq",
+          "definitionEn": "Progress in science, technology or knowledge."
+        },
+        {
+          "id": "deep-ocean-005",
+          "term": "Mystery",
+          "partOfSpeech": "noun",
+          "translationUz": "sir; jumboq",
+          "definitionEn": "Something that is difficult to explain or understand."
+        },
+        {
+          "id": "deep-ocean-006",
+          "term": "Isolation",
+          "partOfSpeech": "noun",
+          "translationUz": "ajralib qolish; yakkalanish",
+          "definitionEn": "The state of being separate from others."
+        },
+        {
+          "id": "deep-ocean-007",
+          "term": "Consistent",
+          "partOfSpeech": "adjective",
+          "translationUz": "izchil; doimiy",
+          "definitionEn": "Always happening or behaving in the same way."
+        },
+        {
+          "id": "deep-ocean-008",
+          "term": "Autonomous vehicle",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "avtonom (haydovchisiz) transport vositasi",
+          "definitionEn": "A vehicle that can move without a person controlling it."
+        },
+        {
+          "id": "deep-ocean-009",
+          "term": "Submerged",
+          "partOfSpeech": "adjective",
+          "translationUz": "suv ostida qolgan",
+          "definitionEn": "Completely under water."
+        },
+        {
+          "id": "deep-ocean-010",
+          "term": "Uncharted",
+          "partOfSpeech": "adjective",
+          "translationUz": "o‘rganilmagan; xaritaga tushirilmagan",
+          "definitionEn": "Not yet explored or shown on a map."
+        },
+        {
+          "id": "deep-ocean-011",
+          "term": "Insight",
+          "partOfSpeech": "noun",
+          "translationUz": "chuqur tushuncha",
+          "definitionEn": "A clear and deep understanding of something."
+        },
+        {
+          "id": "deep-ocean-012",
+          "term": "Adapt",
+          "partOfSpeech": "verb",
+          "translationUz": "moslashmoq",
+          "definitionEn": "To change in order to suit new conditions."
+        },
+        {
+          "id": "deep-ocean-013",
+          "term": "Adaptable",
+          "partOfSpeech": "adjective",
+          "translationUz": "moslashuvchan",
+          "definitionEn": "Able to change easily for new conditions."
+        },
+        {
+          "id": "deep-ocean-014",
+          "term": "Diversity",
+          "partOfSpeech": "noun",
+          "translationUz": "xilma-xillik",
+          "definitionEn": "A range of many different people or things."
+        }
+      ]
+    },
+    {
+      "id": "climate-change-lunar-storage",
+      "title": "The Impact of Climate Change on Our Planet · Scientists Propose Lunar Storage",
+      "wordCount": 26,
+      "words": [
+        {
+          "id": "climate-change-lunar-storage-001",
+          "term": "Face",
+          "partOfSpeech": "verb",
+          "translationUz": "duch kelmoq; yuzlashmoq",
+          "definitionEn": "To have to deal with a difficult situation."
+        },
+        {
+          "id": "climate-change-lunar-storage-002",
+          "term": "Long-term",
+          "partOfSpeech": "adjective",
+          "translationUz": "uzoq muddatli",
+          "definitionEn": "Continuing for a long time into the future."
+        },
+        {
+          "id": "climate-change-lunar-storage-003",
+          "term": "Trap",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "ushlab qolmoq; tuzoq",
+          "definitionEn": "To keep something in a place so it cannot escape."
+        },
+        {
+          "id": "climate-change-lunar-storage-004",
+          "term": "Lead to",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "…ga olib kelmoq",
+          "definitionEn": "To have something as a result."
+        },
+        {
+          "id": "climate-change-lunar-storage-005",
+          "term": "Drought",
+          "partOfSpeech": "noun",
+          "translationUz": "qurg‘oqchilik",
+          "definitionEn": "A long time with little or no rain."
+        },
+        {
+          "id": "climate-change-lunar-storage-006",
+          "term": "Struggle with",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "…bilan qiynalmoq; …ga qarshi kurashmoq",
+          "definitionEn": "To find something difficult to deal with."
+        },
+        {
+          "id": "climate-change-lunar-storage-007",
+          "term": "Wildfire",
+          "partOfSpeech": "noun",
+          "translationUz": "o‘rmon (dala) yong‘ini",
+          "definitionEn": "A fire that spreads quickly through forests or fields."
+        },
+        {
+          "id": "climate-change-lunar-storage-008",
+          "term": "Release",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "chiqarmoq; ajratib chiqarmoq",
+          "definitionEn": "To let something go out or be free."
+        },
+        {
+          "id": "climate-change-lunar-storage-009",
+          "term": "Energy-saving",
+          "partOfSpeech": "adjective",
+          "translationUz": "energiya tejaydigan",
+          "definitionEn": "Using less energy than usual."
+        },
+        {
+          "id": "climate-change-lunar-storage-010",
+          "term": "Bulb",
+          "partOfSpeech": "noun",
+          "translationUz": "lampochka",
+          "definitionEn": "The glass part of a lamp that gives light."
+        },
+        {
+          "id": "climate-change-lunar-storage-011",
+          "term": "Propose",
+          "partOfSpeech": "verb",
+          "translationUz": "taklif qilmoq; ilgari surmoq",
+          "definitionEn": "To suggest a plan or idea."
+        },
+        {
+          "id": "climate-change-lunar-storage-012",
+          "term": "Endangered",
+          "partOfSpeech": "adjective",
+          "translationUz": "yo‘qolib ketish xavfi ostidagi",
+          "definitionEn": "In danger of disappearing from the world."
+        },
+        {
+          "id": "climate-change-lunar-storage-013",
+          "term": "Vault",
+          "partOfSpeech": "noun",
+          "translationUz": "(qo‘riqlanadigan) omborxona; xazina",
+          "definitionEn": "A strong, safe room for keeping valuable things."
+        },
+        {
+          "id": "climate-change-lunar-storage-014",
+          "term": "Preserve",
+          "partOfSpeech": "verb",
+          "translationUz": "asrab qolmoq",
+          "definitionEn": "To keep something in its original state or good condition."
+        },
+        {
+          "id": "climate-change-lunar-storage-015",
+          "term": "Habitat loss",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "yashash muhitining yo‘qolishi",
+          "definitionEn": "The destruction of places where animals and plants live."
+        },
+        {
+          "id": "climate-change-lunar-storage-016",
+          "term": "Extinct",
+          "partOfSpeech": "adjective",
+          "translationUz": "qirilib ketgan",
+          "definitionEn": "No longer existing, like dinosaurs."
+        },
+        {
+          "id": "climate-change-lunar-storage-017",
+          "term": "Safeguard",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "himoya qilmoq; himoya chorasi",
+          "definitionEn": "To protect something from harm."
+        },
+        {
+          "id": "climate-change-lunar-storage-018",
+          "term": "Cloning",
+          "partOfSpeech": "noun",
+          "translationUz": "klonlash",
+          "definitionEn": "Making an exact copy of a plant or animal from its cells."
+        },
+        {
+          "id": "climate-change-lunar-storage-019",
+          "term": "Pose",
+          "partOfSpeech": "verb",
+          "translationUz": "(xavf, muammo) tug‘dirmoq",
+          "definitionEn": "To create a problem, danger or question."
+        },
+        {
+          "id": "climate-change-lunar-storage-020",
+          "term": "Achievable",
+          "partOfSpeech": "adjective",
+          "translationUz": "erishsa bo‘ladigan",
+          "definitionEn": "That can be reached or done successfully."
+        },
+        {
+          "id": "climate-change-lunar-storage-021",
+          "term": "Decade",
+          "partOfSpeech": "noun",
+          "translationUz": "o‘n yillik",
+          "definitionEn": "A period of ten years."
+        },
+        {
+          "id": "climate-change-lunar-storage-022",
+          "term": "Space-resistant",
+          "partOfSpeech": "adjective",
+          "translationUz": "kosmos sharoitiga chidamli",
+          "definitionEn": "Able to survive the conditions in space."
+        },
+        {
+          "id": "climate-change-lunar-storage-023",
+          "term": "Spark",
+          "partOfSpeech": "verb",
+          "translationUz": "keltirib chiqarmoq; uyg‘otmoq",
+          "definitionEn": "To cause something to start."
+        },
+        {
+          "id": "climate-change-lunar-storage-024",
+          "term": "Partnership",
+          "partOfSpeech": "noun",
+          "translationUz": "hamkorlik; sheriklik",
+          "definitionEn": "A relationship in which people or groups work together."
+        },
+        {
+          "id": "climate-change-lunar-storage-025",
+          "term": "Groundbreaking",
+          "partOfSpeech": "adjective",
+          "translationUz": "inqilobiy; yangi yo‘l ochuvchi",
+          "definitionEn": "Completely new and very important."
+        },
+        {
+          "id": "climate-change-lunar-storage-026",
+          "term": "To be under threat",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "xavf ostida bo‘lmoq",
+          "definitionEn": "To be in danger of being harmed or lost."
+        }
+      ]
+    },
+    {
+      "id": "trump-rally-and-tokyo-fish-market",
+      "title": "Donald Trump Shot at During Rally · Tokyo's Old Fish Market Area to Be Redeveloped",
+      "wordCount": 40,
+      "words": [
+        {
+          "id": "trump-rally-and-tokyo-fish-market-001",
+          "term": "Former",
+          "partOfSpeech": "adjective",
+          "translationUz": "sobiq; avvalgi",
+          "definitionEn": "Having a position in the past but not now."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-002",
+          "term": "Rally",
+          "partOfSpeech": "noun",
+          "translationUz": "miting; ommaviy yig‘in",
+          "definitionEn": "A large public meeting to support a person or idea."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-003",
+          "term": "Attacker",
+          "partOfSpeech": "noun",
+          "translationUz": "hujumchi",
+          "definitionEn": "A person who tries to hurt someone."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-004",
+          "term": "Result in",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "…ga olib kelmoq; …bilan yakunlanmoq",
+          "definitionEn": "To cause something to happen."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-005",
+          "term": "Spectator",
+          "partOfSpeech": "noun",
+          "translationUz": "tomoshabin",
+          "definitionEn": "A person who watches an event."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-006",
+          "term": "Critical",
+          "partOfSpeech": "adjective",
+          "translationUz": "og‘ir (ahvol); juda muhim",
+          "definitionEn": "Very serious or dangerous; extremely important."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-007",
+          "term": "Immediately",
+          "partOfSpeech": "adverb",
+          "translationUz": "darhol; zudlik bilan",
+          "definitionEn": "At once; without waiting."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-008",
+          "term": "Shield",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "to‘sib himoya qilmoq; qalqon",
+          "definitionEn": "To protect someone or something from danger."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-009",
+          "term": "Whisk",
+          "partOfSpeech": "verb",
+          "translationUz": "tezda olib ketmoq",
+          "definitionEn": "To take someone somewhere very quickly."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-010",
+          "term": "Offstage",
+          "partOfSpeech": "adverb/adjective",
+          "translationUz": "sahna ortida; sahnadan tashqarida",
+          "definitionEn": "Not on the stage; where the audience cannot see."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-011",
+          "term": "Reveal",
+          "partOfSpeech": "verb",
+          "translationUz": "oshkor qilmoq; ma’lum qilmoq",
+          "definitionEn": "To make something known that was secret."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-012",
+          "term": "Pierce",
+          "partOfSpeech": "verb",
+          "translationUz": "teshib o‘tmoq",
+          "definitionEn": "To make a hole through something with a sharp object."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-013",
+          "term": "Bleeding",
+          "partOfSpeech": "noun/adjective",
+          "translationUz": "qon ketishi; qonayotgan",
+          "definitionEn": "The loss of blood from the body."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-014",
+          "term": "Discharge",
+          "partOfSpeech": "verb",
+          "translationUz": "kasalxonadan chiqarmoq; javob bermoq",
+          "definitionEn": "To allow someone to leave a hospital."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-015",
+          "term": "Incident",
+          "partOfSpeech": "noun",
+          "translationUz": "hodisa; voqea",
+          "definitionEn": "An event, especially an unusual or violent one."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-016",
+          "term": "Assassination",
+          "partOfSpeech": "noun",
+          "translationUz": "suiqasd; (siyosiy) qotillik",
+          "definitionEn": "The murder of a famous or important person."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-017",
+          "term": "Attempt",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "urinish; urinib ko‘rmoq",
+          "definitionEn": "An effort to do something; to try."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-018",
+          "term": "To be armed with",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "…bilan qurollangan bo‘lmoq",
+          "definitionEn": "To be carrying a weapon."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-019",
+          "term": "Rifle",
+          "partOfSpeech": "noun",
+          "translationUz": "miltiq",
+          "definitionEn": "A long gun fired from the shoulder."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-020",
+          "term": "Motive",
+          "partOfSpeech": "noun",
+          "translationUz": "sabab; niyat",
+          "definitionEn": "The reason why someone does something."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-021",
+          "term": "Remain unchanged",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "o‘zgarishsiz qolmoq",
+          "definitionEn": "To stay the same."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-022",
+          "term": "Urban",
+          "partOfSpeech": "adjective",
+          "translationUz": "shaharga oid",
+          "definitionEn": "Connected with a city or town."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-023",
+          "term": "FBI",
+          "partOfSpeech": "noun",
+          "translationUz": "FTB (AQSH Federal tergov byurosi)",
+          "definitionEn": "The US Federal Bureau of Investigation."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-024",
+          "term": "Investigate",
+          "partOfSpeech": "verb",
+          "translationUz": "tergov qilmoq; tekshirmoq",
+          "definitionEn": "To try to find out the facts about something."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-025",
+          "term": "Posting",
+          "partOfSpeech": "noun",
+          "translationUz": "(internetdagi) post; e’lon",
+          "definitionEn": "A message put on a website or social media."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-026",
+          "term": "Bully",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "zo‘ravon; zo‘ravonlik qilmoq",
+          "definitionEn": "A person who hurts or frightens weaker people."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-027",
+          "term": "Approachable",
+          "partOfSpeech": "adjective",
+          "translationUz": "muloqotga ochiq; dilkash",
+          "definitionEn": "Friendly and easy to talk to."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-028",
+          "term": "Tie",
+          "partOfSpeech": "noun",
+          "translationUz": "aloqa, rishta; galstuk",
+          "definitionEn": "A connection between people or groups; also a strip of cloth worn around the neck."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-029",
+          "term": "Contrary to",
+          "partOfSpeech": "phrase",
+          "translationUz": "…ga zid ravishda; …ga qarama-qarshi",
+          "definitionEn": "Opposite to what is said or believed."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-030",
+          "term": "Resilience",
+          "partOfSpeech": "noun",
+          "translationUz": "bardoshlilik; irodalilik",
+          "definitionEn": "The ability to recover quickly after something bad."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-031",
+          "term": "Unity",
+          "partOfSpeech": "noun",
+          "translationUz": "birlik; hamjihatlik",
+          "definitionEn": "The state of being together or in agreement."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-032",
+          "term": "Spark",
+          "partOfSpeech": "verb",
+          "translationUz": "keltirib chiqarmoq; uyg‘otmoq",
+          "definitionEn": "To cause something to start."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-033",
+          "term": "Demolish",
+          "partOfSpeech": "verb",
+          "translationUz": "buzib tashlamoq (bino)",
+          "definitionEn": "To completely destroy a building."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-034",
+          "term": "Compete with",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "…bilan raqobatlashmoq",
+          "definitionEn": "To try to be better than someone else."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-035",
+          "term": "Oppose",
+          "partOfSpeech": "verb",
+          "translationUz": "qarshi chiqmoq",
+          "definitionEn": "To disagree with something and try to stop it."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-036",
+          "term": "To be concerned about",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "…dan xavotirda bo‘lmoq",
+          "definitionEn": "To be worried about something."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-037",
+          "term": "Lot",
+          "partOfSpeech": "noun",
+          "translationUz": "yer maydoni",
+          "definitionEn": "An area of land used for a particular purpose."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-038",
+          "term": "Vibrant",
+          "partOfSpeech": "adjective",
+          "translationUz": "jo‘shqin; hayotga to‘la",
+          "definitionEn": "Full of life, energy and colour."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-039",
+          "term": "City officials",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "shahar rasmiylari",
+          "definitionEn": "People who work for the government of a city."
+        },
+        {
+          "id": "trump-rally-and-tokyo-fish-market-040",
+          "term": "Finalize",
+          "partOfSpeech": "verb",
+          "translationUz": "yakuniy qarorga kelmoq; uzil-kesil tasdiqlamoq",
+          "definitionEn": "To complete the last part of a plan or agreement."
+        }
+      ]
+    },
+    {
+      "id": "koalas-odd-jobs-euro-2024",
+      "title": "Wildlife Park Bans Koala Cuddles · Tasmania Offers 'Odd Jobs' for Tourists · Fans Come to Germany for Euro 2024",
+      "wordCount": 44,
+      "words": [
+        {
+          "id": "koalas-odd-jobs-euro-2024-001",
+          "term": "Cuddle",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "quchoqlash; erkalab quchmoq",
+          "definitionEn": "A loving hug."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-002",
+          "term": "Ban",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "taqiqlamoq; taqiq",
+          "definitionEn": "To officially say that something is not allowed."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-003",
+          "term": "Sanctuary",
+          "partOfSpeech": "noun",
+          "translationUz": "qo‘riqxona; panoh",
+          "definitionEn": "A safe place for animals or people."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-004",
+          "term": "Celebrity",
+          "partOfSpeech": "noun",
+          "translationUz": "mashhur shaxs",
+          "definitionEn": "A famous person."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-005",
+          "term": "Animal rights group",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "hayvonlar huquqlarini himoya qiluvchi guruh",
+          "definitionEn": "People who work to protect animals."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-006",
+          "term": "Pleased",
+          "partOfSpeech": "adjective",
+          "translationUz": "mamnun; xursand",
+          "definitionEn": "Happy about something."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-007",
+          "term": "Stressful",
+          "partOfSpeech": "adjective",
+          "translationUz": "asabiylashtiradigan; stressli",
+          "definitionEn": "Making you feel worried and tired."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-008",
+          "term": "Biodiversity",
+          "partOfSpeech": "noun",
+          "translationUz": "biologik xilma-xillik",
+          "definitionEn": "The variety of plants and animals in a place."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-009",
+          "term": "Bring in",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "(daromad) keltirmoq",
+          "definitionEn": "To earn or attract money."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-010",
+          "term": "Threat",
+          "partOfSpeech": "noun",
+          "translationUz": "tahdid; xavf",
+          "definitionEn": "Something that may cause harm."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-011",
+          "term": "Land clearing",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "yerni (daraxtlardan) tozalash",
+          "definitionEn": "Cutting down trees to use the land."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-012",
+          "term": "Bushfire",
+          "partOfSpeech": "noun",
+          "translationUz": "o‘rmon yong‘ini",
+          "definitionEn": "A fire that spreads through wild land."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-013",
+          "term": "Disease",
+          "partOfSpeech": "noun",
+          "translationUz": "kasallik",
+          "definitionEn": "An illness."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-014",
+          "term": "Endangered",
+          "partOfSpeech": "adjective",
+          "translationUz": "yo‘qolib ketish xavfi ostidagi",
+          "definitionEn": "In danger of disappearing from the world."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-015",
+          "term": "Interaction",
+          "partOfSpeech": "noun",
+          "translationUz": "o‘zaro ta’sir; muloqot",
+          "definitionEn": "Contact between people, animals or things."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-016",
+          "term": "Treatment",
+          "partOfSpeech": "noun",
+          "translationUz": "munosabat; davolash",
+          "definitionEn": "The way you behave towards someone; medical care."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-017",
+          "term": "Beloved",
+          "partOfSpeech": "adjective",
+          "translationUz": "sevimli",
+          "definitionEn": "Loved very much."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-018",
+          "term": "Odd job",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "g‘alati ish; tasodifiy ish",
+          "definitionEn": "Unusual work; also small jobs of different kinds."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-019",
+          "term": "Campaign",
+          "partOfSpeech": "noun",
+          "translationUz": "kampaniya",
+          "definitionEn": "A plan of activities to reach a goal."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-020",
+          "term": "Swap",
+          "partOfSpeech": "verb",
+          "translationUz": "almashtirmoq",
+          "definitionEn": "To exchange one thing for another."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-021",
+          "term": "Off-season",
+          "partOfSpeech": "noun",
+          "translationUz": "mavsumdan tashqari davr",
+          "definitionEn": "The time of year when few tourists come."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-022",
+          "term": "Paranormal",
+          "partOfSpeech": "adjective",
+          "translationUz": "g‘ayritabiiy",
+          "definitionEn": "That science cannot explain, like ghosts."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-023",
+          "term": "Investigator",
+          "partOfSpeech": "noun",
+          "translationUz": "tadqiqotchi; tergovchi",
+          "definitionEn": "A person who tries to find out the truth."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-024",
+          "term": "Stargazer",
+          "partOfSpeech": "noun",
+          "translationUz": "yulduzlarni kuzatuvchi",
+          "definitionEn": "A person who watches the stars."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-025",
+          "term": "Unpaid",
+          "partOfSpeech": "adjective",
+          "translationUz": "haq to‘lanmaydigan",
+          "definitionEn": "Done without receiving money."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-026",
+          "term": "Cover expenses",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "xarajatlarni qoplamoq",
+          "definitionEn": "To pay all the costs."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-027",
+          "term": "Tourist board",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "turizm tashkiloti",
+          "definitionEn": "An organization that brings visitors to a place."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-028",
+          "term": "Asylum",
+          "partOfSpeech": "noun",
+          "translationUz": "ruhiy kasalliklar shifoxonasi (eski); boshpana",
+          "definitionEn": "An old word for a mental hospital; also protection for refugees."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-029",
+          "term": "Oyster",
+          "partOfSpeech": "noun",
+          "translationUz": "ustritsa",
+          "definitionEn": "A sea animal with a rough shell that people eat."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-030",
+          "term": "Enthusiast",
+          "partOfSpeech": "noun",
+          "translationUz": "ishtiyoqmand",
+          "definitionEn": "A person who is very interested in something."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-031",
+          "term": "Steam train",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "parovoz; bug‘ bilan yuradigan poyezd",
+          "definitionEn": "An old train that runs on steam."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-032",
+          "term": "Truffle hunter",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "tryufel qo‘ziqorini qidiruvchi",
+          "definitionEn": "A person who looks for expensive underground mushrooms."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-033",
+          "term": "Marsupial",
+          "partOfSpeech": "noun",
+          "translationUz": "xaltali hayvon",
+          "definitionEn": "An animal, like a kangaroo, that carries its babies in a pouch."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-034",
+          "term": "Applicant",
+          "partOfSpeech": "noun",
+          "translationUz": "ariza beruvchi",
+          "definitionEn": "A person who asks for a job."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-035",
+          "term": "Tournament",
+          "partOfSpeech": "noun",
+          "translationUz": "turnir; musobaqa",
+          "definitionEn": "A competition with many games."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-036",
+          "term": "Defeat",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "mag‘lub etmoq; mag‘lubiyat",
+          "definitionEn": "To win against someone."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-037",
+          "term": "Kilt",
+          "partOfSpeech": "noun",
+          "translationUz": "kilt (shotland erkaklar yubkasi)",
+          "definitionEn": "A traditional Scottish skirt worn by men."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-038",
+          "term": "In a row",
+          "partOfSpeech": "phrase",
+          "translationUz": "ketma-ket",
+          "definitionEn": "One after another without a break."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-039",
+          "term": "Festive atmosphere",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "bayramona muhit",
+          "definitionEn": "A happy feeling like at a party or holiday."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-040",
+          "term": "Opening ceremony",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "ochilish marosimi",
+          "definitionEn": "The formal event that starts a competition."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-041",
+          "term": "Anthem",
+          "partOfSpeech": "noun",
+          "translationUz": "madhiya",
+          "definitionEn": "The official song of a country."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-042",
+          "term": "Passionately",
+          "partOfSpeech": "adverb",
+          "translationUz": "ehtiros bilan; jo‘shqinlik bilan",
+          "definitionEn": "With very strong feeling."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-043",
+          "term": "Venue",
+          "partOfSpeech": "noun",
+          "translationUz": "tadbir o‘tadigan joy",
+          "definitionEn": "The place where an event happens."
+        },
+        {
+          "id": "koalas-odd-jobs-euro-2024-044",
+          "term": "Estimate",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "taxminan hisoblamoq; taxminiy baho",
+          "definitionEn": "To guess a number or amount carefully."
+        }
+      ]
+    },
+    {
+      "id": "workations-bird-flu-starship",
+      "title": "Secret 'Workations' · Bird Flu · Starship Ocean Landing",
+      "wordCount": 40,
+      "words": [
+        {
+          "id": "workations-bird-flu-starship-001",
+          "term": "Remotely",
+          "partOfSpeech": "adverb",
+          "translationUz": "masofadan turib",
+          "definitionEn": "From a distance, not in the office."
+        },
+        {
+          "id": "workations-bird-flu-starship-002",
+          "term": "Trainer",
+          "partOfSpeech": "noun",
+          "translationUz": "murabbiy; trener",
+          "definitionEn": "A person who teaches skills to people or animals."
+        },
+        {
+          "id": "workations-bird-flu-starship-003",
+          "term": "Spot",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "joy; payqab qolmoq",
+          "definitionEn": "A particular place; to notice someone or something."
+        },
+        {
+          "id": "workations-bird-flu-starship-004",
+          "term": "Avoid",
+          "partOfSpeech": "verb",
+          "translationUz": "oldini olmoq; chetlab o‘tmoq",
+          "definitionEn": "To stay away from something or stop it from happening."
+        },
+        {
+          "id": "workations-bird-flu-starship-005",
+          "term": "Work-driven",
+          "partOfSpeech": "adjective",
+          "translationUz": "ishga berilgan",
+          "definitionEn": "Giving most of your energy and attention to work."
+        },
+        {
+          "id": "workations-bird-flu-starship-006",
+          "term": "Employee",
+          "partOfSpeech": "noun",
+          "translationUz": "xodim; ishchi",
+          "definitionEn": "A person who is paid to work for someone."
+        },
+        {
+          "id": "workations-bird-flu-starship-007",
+          "term": "Additionally",
+          "partOfSpeech": "adverb",
+          "translationUz": "bundan tashqari; qo‘shimcha ravishda",
+          "definitionEn": "Also; as an extra fact."
+        },
+        {
+          "id": "workations-bird-flu-starship-008",
+          "term": "Productive",
+          "partOfSpeech": "adjective",
+          "translationUz": "samarali; unumli",
+          "definitionEn": "Doing or producing a lot."
+        },
+        {
+          "id": "workations-bird-flu-starship-009",
+          "term": "Deal",
+          "partOfSpeech": "noun",
+          "translationUz": "foydali taklif; bitim",
+          "definitionEn": "A good price or offer; an agreement."
+        },
+        {
+          "id": "workations-bird-flu-starship-010",
+          "term": "Background",
+          "partOfSpeech": "noun",
+          "translationUz": "fon; orqa ko‘rinish",
+          "definitionEn": "The part of a picture or view behind the main thing."
+        },
+        {
+          "id": "workations-bird-flu-starship-011",
+          "term": "In response",
+          "partOfSpeech": "phrase",
+          "translationUz": "javoban",
+          "definitionEn": "As a reaction to something."
+        },
+        {
+          "id": "workations-bird-flu-starship-012",
+          "term": "Discount",
+          "partOfSpeech": "noun",
+          "translationUz": "chegirma",
+          "definitionEn": "An amount taken off the usual price."
+        },
+        {
+          "id": "workations-bird-flu-starship-013",
+          "term": "Appealing",
+          "partOfSpeech": "adjective",
+          "translationUz": "jozibali; o‘ziga tortadigan",
+          "definitionEn": "Attractive or interesting."
+        },
+        {
+          "id": "workations-bird-flu-starship-014",
+          "term": "Announce",
+          "partOfSpeech": "verb",
+          "translationUz": "e’lon qilmoq",
+          "definitionEn": "To tell people something officially."
+        },
+        {
+          "id": "workations-bird-flu-starship-015",
+          "term": "Infect",
+          "partOfSpeech": "verb",
+          "translationUz": "(kasallik) yuqtirmoq",
+          "definitionEn": "To give someone a disease."
+        },
+        {
+          "id": "workations-bird-flu-starship-016",
+          "term": "Poultry",
+          "partOfSpeech": "noun",
+          "translationUz": "parranda; parranda go‘shti",
+          "definitionEn": "Chickens, ducks and other birds kept for eggs or meat."
+        },
+        {
+          "id": "workations-bird-flu-starship-017",
+          "term": "Fever",
+          "partOfSpeech": "noun",
+          "translationUz": "isitma",
+          "definitionEn": "A body temperature that is higher than normal."
+        },
+        {
+          "id": "workations-bird-flu-starship-018",
+          "term": "Shortness of breath",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "nafas qisilishi",
+          "definitionEn": "Difficulty in breathing."
+        },
+        {
+          "id": "workations-bird-flu-starship-019",
+          "term": "Nausea",
+          "partOfSpeech": "noun",
+          "translationUz": "ko‘ngil aynishi",
+          "definitionEn": "The feeling that you are going to be sick."
+        },
+        {
+          "id": "workations-bird-flu-starship-020",
+          "term": "Health ministry",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "sog‘liqni saqlash vazirligi",
+          "definitionEn": "The government department responsible for health."
+        },
+        {
+          "id": "workations-bird-flu-starship-021",
+          "term": "Confirm",
+          "partOfSpeech": "verb",
+          "translationUz": "tasdiqlamoq",
+          "definitionEn": "To say or show that something is definitely true."
+        },
+        {
+          "id": "workations-bird-flu-starship-022",
+          "term": "Outbreak of something",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "(kasallik va h.k.) avj olishi",
+          "definitionEn": "The sudden start of a disease or something bad."
+        },
+        {
+          "id": "workations-bird-flu-starship-023",
+          "term": "The presence of something",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "biror narsaning mavjudligi",
+          "definitionEn": "The fact that something is in a place."
+        },
+        {
+          "id": "workations-bird-flu-starship-024",
+          "term": "Nearby",
+          "partOfSpeech": "adjective/adverb",
+          "translationUz": "yaqin atrofdagi; yaqinida",
+          "definitionEn": "Not far away."
+        },
+        {
+          "id": "workations-bird-flu-starship-025",
+          "term": "Concerned about",
+          "partOfSpeech": "adjective phrase",
+          "translationUz": "…dan xavotirda",
+          "definitionEn": "Worried about something."
+        },
+        {
+          "id": "workations-bird-flu-starship-026",
+          "term": "Emphasize",
+          "partOfSpeech": "verb",
+          "translationUz": "ta’kidlamoq; urg‘u bermoq",
+          "definitionEn": "To show that something is especially important."
+        },
+        {
+          "id": "workations-bird-flu-starship-027",
+          "term": "Monitor",
+          "partOfSpeech": "verb",
+          "translationUz": "kuzatib bormoq; nazorat qilmoq",
+          "definitionEn": "To watch and check something over time."
+        },
+        {
+          "id": "workations-bird-flu-starship-028",
+          "term": "Complete",
+          "partOfSpeech": "verb/adjective",
+          "translationUz": "yakunlamoq; to‘liq",
+          "definitionEn": "To finish something; having all its parts."
+        },
+        {
+          "id": "workations-bird-flu-starship-029",
+          "term": "Land",
+          "partOfSpeech": "verb",
+          "translationUz": "qo‘nmoq",
+          "definitionEn": "To come down to the ground or water from the air."
+        },
+        {
+          "id": "workations-bird-flu-starship-030",
+          "term": "Intact",
+          "partOfSpeech": "adjective",
+          "translationUz": "butun; shikastlanmagan",
+          "definitionEn": "Complete and not damaged."
+        },
+        {
+          "id": "workations-bird-flu-starship-031",
+          "term": "Hover over",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "ustida muallaq turmoq",
+          "definitionEn": "To stay in the air above something."
+        },
+        {
+          "id": "workations-bird-flu-starship-032",
+          "term": "Breakthrough",
+          "partOfSpeech": "noun",
+          "translationUz": "yirik yutuq; kashfiyot",
+          "definitionEn": "An important new discovery or success."
+        },
+        {
+          "id": "workations-bird-flu-starship-033",
+          "term": "Launch",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "uchirmoq; ishga tushirmoq",
+          "definitionEn": "To send something into space; to start something new."
+        },
+        {
+          "id": "workations-bird-flu-starship-034",
+          "term": "During the descent",
+          "partOfSpeech": "phrase",
+          "translationUz": "pastga tushish paytida",
+          "definitionEn": "While coming down."
+        },
+        {
+          "id": "workations-bird-flu-starship-035",
+          "term": "Perfect",
+          "partOfSpeech": "verb",
+          "translationUz": "mukammallashtirmoq",
+          "definitionEn": "To make something as good as it can be."
+        },
+        {
+          "id": "workations-bird-flu-starship-036",
+          "term": "Revolutionize",
+          "partOfSpeech": "verb",
+          "translationUz": "tubdan o‘zgartirmoq",
+          "definitionEn": "To completely change how something is done."
+        },
+        {
+          "id": "workations-bird-flu-starship-037",
+          "term": "Enable",
+          "partOfSpeech": "verb",
+          "translationUz": "imkon bermoq",
+          "definitionEn": "To make it possible for someone to do something."
+        },
+        {
+          "id": "workations-bird-flu-starship-038",
+          "term": "Mission",
+          "partOfSpeech": "noun",
+          "translationUz": "missiya; topshiriq",
+          "definitionEn": "An important job or a journey into space."
+        },
+        {
+          "id": "workations-bird-flu-starship-039",
+          "term": "Expand",
+          "partOfSpeech": "verb",
+          "translationUz": "kengaytirmoq; kengaymoq",
+          "definitionEn": "To become or make something larger."
+        },
+        {
+          "id": "workations-bird-flu-starship-040",
+          "term": "Reusable",
+          "partOfSpeech": "adjective",
+          "translationUz": "qayta ishlatsa bo‘ladigan",
+          "definitionEn": "That can be used again."
+        }
+      ]
+    },
+    {
+      "id": "safe-in-lake-rain-repair-rules",
+      "title": "Couple Find Safe in Lake · Rain and Happiness · New EU Repair Rules",
+      "wordCount": 40,
+      "words": [
+        {
+          "id": "safe-in-lake-rain-repair-rules-001",
+          "term": "Throw",
+          "partOfSpeech": "verb",
+          "translationUz": "otmoq; uloqtirmoq",
+          "definitionEn": "To send something through the air with your hand."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-002",
+          "term": "Line",
+          "partOfSpeech": "noun",
+          "translationUz": "arqon; (qarmoq) ipi",
+          "definitionEn": "A long piece of string or rope, for example for fishing."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-003",
+          "term": "Unexpected",
+          "partOfSpeech": "adjective",
+          "translationUz": "kutilmagan",
+          "definitionEn": "Surprising because you did not think it would happen."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-004",
+          "term": "Discovery",
+          "partOfSpeech": "noun",
+          "translationUz": "topilma; kashfiyot",
+          "definitionEn": "Something found for the first time, or the act of finding it."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-005",
+          "term": "Treasure-hunting",
+          "partOfSpeech": "noun",
+          "translationUz": "xazina qidirish",
+          "definitionEn": "The activity of looking for valuable hidden things."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-006",
+          "term": "Cash",
+          "partOfSpeech": "noun",
+          "translationUz": "naqd pul",
+          "definitionEn": "Money in the form of notes and coins."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-007",
+          "term": "Owner",
+          "partOfSpeech": "noun",
+          "translationUz": "egasi",
+          "definitionEn": "A person who something belongs to."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-008",
+          "term": "To be amazed",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "hayratda qolmoq",
+          "definitionEn": "To be very surprised."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-009",
+          "term": "Extraordinary",
+          "partOfSpeech": "adjective",
+          "translationUz": "favqulodda; g‘ayrioddiy",
+          "definitionEn": "Very unusual or surprising."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-010",
+          "term": "Previously",
+          "partOfSpeech": "adverb",
+          "translationUz": "ilgari; avval",
+          "definitionEn": "Before now or before a certain time."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-011",
+          "term": "Gloomy",
+          "partOfSpeech": "adjective",
+          "translationUz": "ma’yus; g‘ira-shira",
+          "definitionEn": "Dark in a way that makes you feel sad."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-012",
+          "term": "Well-being",
+          "partOfSpeech": "noun",
+          "translationUz": "farovonlik; o‘zini yaxshi his qilish",
+          "definitionEn": "The state of being healthy and happy."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-013",
+          "term": "Boost",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "oshirmoq; ko‘tarmoq",
+          "definitionEn": "To increase or improve something."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-014",
+          "term": "Average",
+          "partOfSpeech": "adjective/noun",
+          "translationUz": "o‘rtacha",
+          "definitionEn": "Usual or ordinary; a typical amount."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-015",
+          "term": "Tendency",
+          "partOfSpeech": "noun",
+          "translationUz": "moyillik; tendensiya",
+          "definitionEn": "A way that someone or something usually behaves."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-016",
+          "term": "Compelling",
+          "partOfSpeech": "adjective",
+          "translationUz": "ishonarli; e’tiborni tortadigan",
+          "definitionEn": "Very interesting, or strong enough to make you believe it."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-017",
+          "term": "Settings",
+          "partOfSpeech": "noun",
+          "translationUz": "muhit; sharoitlar",
+          "definitionEn": "The places or conditions in which things happen."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-018",
+          "term": "Enhance",
+          "partOfSpeech": "verb",
+          "translationUz": "yaxshilamoq; boyitmoq",
+          "definitionEn": "To improve the quality of something."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-019",
+          "term": "Additionally",
+          "partOfSpeech": "adverb",
+          "translationUz": "bundan tashqari; qo‘shimcha ravishda",
+          "definitionEn": "Also; as an extra fact."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-020",
+          "term": "Earthy",
+          "partOfSpeech": "adjective",
+          "translationUz": "tuproq hidli; tuproqsimon",
+          "definitionEn": "Like soil, especially in smell or colour."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-021",
+          "term": "Scent",
+          "partOfSpeech": "noun",
+          "translationUz": "xushbo‘y hid; is",
+          "definitionEn": "A pleasant or particular smell."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-022",
+          "term": "Calming",
+          "partOfSpeech": "adjective",
+          "translationUz": "tinchlantiruvchi",
+          "definitionEn": "Making you feel relaxed and peaceful."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-023",
+          "term": "Inhale",
+          "partOfSpeech": "verb",
+          "translationUz": "nafas olmoq; hidlab tortmoq",
+          "definitionEn": "To breathe in."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-024",
+          "term": "Various",
+          "partOfSpeech": "adjective",
+          "translationUz": "turli; har xil",
+          "definitionEn": "Several different."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-025",
+          "term": "Relaxation",
+          "partOfSpeech": "noun",
+          "translationUz": "dam olish; bo‘shashish",
+          "definitionEn": "The state of resting and feeling calm."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-026",
+          "term": "Physical activity",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "jismoniy faollik",
+          "definitionEn": "Movement of the body, such as walking or sport."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-027",
+          "term": "Social interaction",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "ijtimoiy muloqot",
+          "definitionEn": "Talking to and spending time with other people."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-028",
+          "term": "Regardless of",
+          "partOfSpeech": "preposition",
+          "translationUz": "…dan qat’i nazar",
+          "definitionEn": "Without being affected by something."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-029",
+          "term": "Hesitate",
+          "partOfSpeech": "verb",
+          "translationUz": "ikkilanmoq",
+          "definitionEn": "To stop before doing something because you are not sure."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-030",
+          "term": "Put on",
+          "partOfSpeech": "phrasal verb",
+          "translationUz": "kiymoq",
+          "definitionEn": "To place clothes or shoes on your body."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-031",
+          "term": "Aim to",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "maqsad qilmoq",
+          "definitionEn": "To plan or hope to do something."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-032",
+          "term": "Warranty",
+          "partOfSpeech": "noun",
+          "translationUz": "kafolat",
+          "definitionEn": "A written promise to repair or replace a product."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-033",
+          "term": "Typically",
+          "partOfSpeech": "adverb",
+          "translationUz": "odatda",
+          "definitionEn": "In most cases; usually."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-034",
+          "term": "Requirement",
+          "partOfSpeech": "noun",
+          "translationUz": "talab",
+          "definitionEn": "Something that is needed or must be done."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-035",
+          "term": "Household products",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "uy-ro‘zg‘or buyumlari",
+          "definitionEn": "Things used in the home."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-036",
+          "term": "Extend",
+          "partOfSpeech": "verb",
+          "translationUz": "uzaytirmoq",
+          "definitionEn": "To make something longer."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-037",
+          "term": "Reasonable",
+          "partOfSpeech": "adjective",
+          "translationUz": "maqbul; oqilona",
+          "definitionEn": "Fair, sensible and not too expensive."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-038",
+          "term": "Spare",
+          "partOfSpeech": "adjective",
+          "translationUz": "ehtiyot (qism); zaxira",
+          "definitionEn": "Extra and kept to be used when needed."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-039",
+          "term": "Mandate",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "majburiy qilib belgilamoq; rasmiy buyruq",
+          "definitionEn": "To officially order that something must be done."
+        },
+        {
+          "id": "safe-in-lake-rain-repair-rules-040",
+          "term": "Second-hand",
+          "partOfSpeech": "adjective",
+          "translationUz": "ishlatilgan; qo‘ldan o‘tgan",
+          "definitionEn": "Not new; owned by someone else before."
+        }
+      ]
+    },
+    {
+      "id": "northern-lights-mt-fuji-ev-tariffs",
+      "title": "Northern Lights over Europe · Japan Blocks Mt Fuji View · Tariffs on Chinese EVs",
+      "wordCount": 40,
+      "words": [
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-001",
+          "term": "Extraordinary",
+          "partOfSpeech": "adjective",
+          "translationUz": "favqulodda; g‘ayrioddiy",
+          "definitionEn": "Very unusual or surprising."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-002",
+          "term": "Spectacle",
+          "partOfSpeech": "noun",
+          "translationUz": "ajoyib manzara; tomosha",
+          "definitionEn": "An impressive and exciting thing to see."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-003",
+          "term": "Hemisphere",
+          "partOfSpeech": "noun",
+          "translationUz": "yarimshar",
+          "definitionEn": "One half of the Earth."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-004",
+          "term": "Mesmerizing",
+          "partOfSpeech": "adjective",
+          "translationUz": "maftun etuvchi; sehrlovchi",
+          "definitionEn": "So beautiful or interesting that you cannot look away."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-005",
+          "term": "Display",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "namoyish; ko‘rsatmoq",
+          "definitionEn": "Something arranged or shown for people to see."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-006",
+          "term": "Interact",
+          "partOfSpeech": "verb",
+          "translationUz": "o‘zaro ta’sirlashmoq; muloqot qilmoq",
+          "definitionEn": "To act together or have an effect on each other."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-007",
+          "term": "Occur",
+          "partOfSpeech": "verb",
+          "translationUz": "sodir bo‘lmoq; yuz bermoq",
+          "definitionEn": "To happen."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-008",
+          "term": "Typically",
+          "partOfSpeech": "adverb",
+          "translationUz": "odatda",
+          "definitionEn": "In most cases; usually."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-009",
+          "term": "Occasionally",
+          "partOfSpeech": "adverb",
+          "translationUz": "ahyon-ahyonda; ba’zan",
+          "definitionEn": "Sometimes, but not often."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-010",
+          "term": "Heightened solar activity",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "quyosh faolligining kuchayishi",
+          "definitionEn": "A time when the sun is more active than usual."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-011",
+          "term": "Issue",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "(rasman) e’lon qilmoq; masala",
+          "definitionEn": "To officially give or announce something; a problem."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-012",
+          "term": "Alerting",
+          "partOfSpeech": "noun/verb",
+          "translationUz": "ogohlantirish",
+          "definitionEn": "Warning people about something."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-013",
+          "term": "Potential",
+          "partOfSpeech": "adjective/noun",
+          "translationUz": "ehtimoliy; salohiyat",
+          "definitionEn": "Possible in the future; the ability to develop."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-014",
+          "term": "Disruption",
+          "partOfSpeech": "noun",
+          "translationUz": "uzilish; izdan chiqish",
+          "definitionEn": "A situation in which something cannot continue as normal."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-015",
+          "term": "Visibility",
+          "partOfSpeech": "noun",
+          "translationUz": "ko‘rinish darajasi",
+          "definitionEn": "How far or how clearly you can see."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-016",
+          "term": "Attribute",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "…ga bog‘lamoq (sababini); xususiyat",
+          "definitionEn": "To say that something is caused by something else."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-017",
+          "term": "Moderate",
+          "partOfSpeech": "adjective",
+          "translationUz": "o‘rtacha; mo‘tadil",
+          "definitionEn": "Neither very big nor very small, strong nor weak."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-018",
+          "term": "Renowned",
+          "partOfSpeech": "adjective",
+          "translationUz": "mashhur; dong‘i ketgan",
+          "definitionEn": "Famous and respected."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-019",
+          "term": "Viewing",
+          "partOfSpeech": "noun",
+          "translationUz": "tomosha qilish; ko‘rish",
+          "definitionEn": "The act of looking at or watching something."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-020",
+          "term": "Bustling",
+          "partOfSpeech": "adjective",
+          "translationUz": "gavjum; serqatnov",
+          "definitionEn": "Full of busy, active people."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-021",
+          "term": "Erect",
+          "partOfSpeech": "verb",
+          "translationUz": "o‘rnatmoq; barpo etmoq",
+          "definitionEn": "To build something or put it in an upright position."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-022",
+          "term": "Barrier",
+          "partOfSpeech": "noun",
+          "translationUz": "to‘siq; g‘ov",
+          "definitionEn": "Something that stops people from passing."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-023",
+          "term": "Disregard",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "mensimaslik; e’tiborsiz qoldirmoq",
+          "definitionEn": "To ignore something or treat it as unimportant."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-024",
+          "term": "Littering",
+          "partOfSpeech": "noun",
+          "translationUz": "axlat tashlash (ko‘chaga)",
+          "definitionEn": "Leaving rubbish in a public place."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-025",
+          "term": "Parking",
+          "partOfSpeech": "noun",
+          "translationUz": "mashina qo‘yish; avtoturargoh",
+          "definitionEn": "Leaving a vehicle in a place for some time."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-026",
+          "term": "Nuisance",
+          "partOfSpeech": "noun",
+          "translationUz": "bezovtalik; noqulaylik",
+          "definitionEn": "A person or thing that annoys people or causes trouble."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-027",
+          "term": "Hazard",
+          "partOfSpeech": "noun",
+          "translationUz": "xavf; xatar",
+          "definitionEn": "Something that can be dangerous."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-028",
+          "term": "Fuel",
+          "partOfSpeech": "verb/noun",
+          "translationUz": "kuchaytirmoq; yoqilg‘i",
+          "definitionEn": "To make something grow or become stronger; a material burned for energy."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-029",
+          "term": "Pent-up",
+          "partOfSpeech": "adjective",
+          "translationUz": "ichda to‘planib qolgan",
+          "definitionEn": "Held back for a long time and not expressed or satisfied."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-030",
+          "term": "Destination",
+          "partOfSpeech": "noun",
+          "translationUz": "manzil",
+          "definitionEn": "The place where someone is going."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-031",
+          "term": "Reflect",
+          "partOfSpeech": "verb",
+          "translationUz": "aks ettirmoq",
+          "definitionEn": "To show or be a sign of something."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-032",
+          "term": "Tension",
+          "partOfSpeech": "noun",
+          "translationUz": "keskinlik; taranglik",
+          "definitionEn": "A feeling of worry or anger between people or countries."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-033",
+          "term": "Contemplate",
+          "partOfSpeech": "verb",
+          "translationUz": "o‘ylab ko‘rmoq; mulohaza qilmoq",
+          "definitionEn": "To think carefully about something."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-034",
+          "term": "The influx of something",
+          "partOfSpeech": "noun phrase",
+          "translationUz": "(odamlar va h.k.) oqib kelishi",
+          "definitionEn": "The arrival of large numbers of people or things."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-035",
+          "term": "Vanish",
+          "partOfSpeech": "verb",
+          "translationUz": "g‘oyib bo‘lmoq",
+          "definitionEn": "To disappear suddenly."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-036",
+          "term": "Fence",
+          "partOfSpeech": "noun",
+          "translationUz": "panjara; devor",
+          "definitionEn": "A structure of wood or wire around an area."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-037",
+          "term": "Declare",
+          "partOfSpeech": "verb",
+          "translationUz": "rasman bildirmoq; ma’lum qilmoq",
+          "definitionEn": "To say something officially and clearly."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-038",
+          "term": "Precautionary",
+          "partOfSpeech": "adjective",
+          "translationUz": "ehtiyot chorasi sifatidagi",
+          "definitionEn": "Done to prevent something bad from happening."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-039",
+          "term": "Tariff",
+          "partOfSpeech": "noun",
+          "translationUz": "boj; tarif",
+          "definitionEn": "A tax on goods coming into a country."
+        },
+        {
+          "id": "northern-lights-mt-fuji-ev-tariffs-040",
+          "term": "Come into effect",
+          "partOfSpeech": "verb phrase",
+          "translationUz": "kuchga kirmoq",
+          "definitionEn": "To start to be used as a law or rule."
+        }
+      ]
     }
   ],
-  "totalWords": 304
+  "totalWords": 868
 }
