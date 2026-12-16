@@ -152,9 +152,9 @@ const bubble = computed(() => {
 </script>
 
 <template>
-  <div class="flex min-h-screen flex-col">
+  <div class="flex min-h-dvh flex-col">
     <!-- top bar -->
-    <div class="mx-auto flex h-20 w-full max-w-lg items-center gap-4 px-4">
+    <div class="mx-auto flex h-20 w-full max-w-lg shrink-0 items-center gap-4 px-4 short:h-12">
       <button
         v-if="screen !== 'landing' && !(screen === 'quick' && !history.length)"
         class="rounded-xl p-1 text-mute hover:text-mute-2"
@@ -170,17 +170,17 @@ const bubble = computed(() => {
       </div>
     </div>
 
-    <main class="mx-auto flex w-full max-w-sm flex-1 flex-col px-4 pb-10">
+    <main class="mx-auto flex w-full max-w-sm flex-1 flex-col px-4 pb-[max(2.5rem,env(safe-area-inset-bottom))] short:pb-[max(1rem,env(safe-area-inset-bottom))]">
       <!-- mascot + speech -->
       <div class="flex flex-col items-center text-center">
-        <Mascot :size="screen === 'landing' ? 150 : 104" :mood="error ? 'sad' : screen === 'landing' ? 'happy' : 'wow'" :bob="screen === 'landing'" />
-        <div class="relative mt-4 rounded-2xl border-2 border-line px-4 py-3 text-lg font-extrabold text-ink-strong">
+        <Mascot :size="screen === 'landing' ? 150 : 104" :mood="error ? 'sad' : screen === 'landing' ? 'happy' : 'wow'" :bob="screen === 'landing'" :class="screen !== 'landing' && 'short:size-16 tiny:hidden'" />
+        <div class="relative mt-4 rounded-2xl border-2 border-line px-4 py-3 text-lg font-extrabold text-ink-strong short:mt-3 short:py-2 short:text-base">
           <span class="absolute -top-[9px] left-1/2 size-4 -translate-x-1/2 rotate-45 border-t-2 border-l-2 border-line bg-bg" />
           {{ bubble }}
         </div>
       </div>
 
-      <div class="mt-8 flex flex-1 flex-col">
+      <div class="mt-8 flex flex-1 flex-col short:mt-4">
         <!-- LANDING -->
         <template v-if="screen === 'landing'">
           <div class="mt-auto space-y-3">
@@ -191,7 +191,7 @@ const bubble = computed(() => {
 
         <!-- QUICK LOGIN (remembered device) -->
         <template v-else-if="screen === 'quick' && remembered">
-          <div class="mb-8 flex items-center justify-center gap-3">
+          <div class="mb-8 flex items-center justify-center gap-3 short:mb-4">
             <Avatar :name="remembered.name" :seed="remembered.username" :size="44" />
             <div class="text-left">
               <p class="font-extrabold text-ink-strong">{{ remembered.name }}</p>
@@ -199,7 +199,7 @@ const bubble = computed(() => {
             </div>
           </div>
           <PinPad ref="pad" :disabled="busy" @complete="onLoginPin" />
-          <p class="mt-4 min-h-6 text-center text-cherry">{{ error }}</p>
+          <p class="mt-4 min-h-6 text-center text-cherry short:mt-2">{{ error }}</p>
           <button class="mx-auto mt-auto text-sm font-extrabold text-wave uppercase hover:brightness-110" @click="switchAccount">
             Not you? Switch account
           </button>
@@ -216,13 +216,13 @@ const bubble = computed(() => {
             placeholder="username"
             class="w-full rounded-2xl border-2 border-line bg-card-2 px-4 py-4 text-lg font-extrabold text-ink-strong outline-none placeholder:text-mute focus:border-wave"
           />
-          <button class="btn-leaf mt-auto w-full" :disabled="username.length < 3">Continue</button>
+          <button class="btn-leaf mt-6 w-full" :disabled="username.length < 3">Continue</button>
         </form>
 
         <!-- LOGIN: pin -->
         <template v-else-if="screen === 'login-pin'">
           <PinPad ref="pad" :disabled="busy" @complete="onLoginPin" />
-          <p class="mt-4 min-h-6 text-center text-cherry">{{ error }}</p>
+          <p class="mt-4 min-h-6 text-center text-cherry short:mt-2">{{ error }}</p>
         </template>
 
         <!-- REGISTER: name -->
@@ -235,7 +235,7 @@ const bubble = computed(() => {
             placeholder="Your name"
             class="w-full rounded-2xl border-2 border-line bg-card-2 px-4 py-4 text-lg font-extrabold text-ink-strong outline-none placeholder:text-mute focus:border-wave"
           />
-          <button class="btn-leaf mt-auto w-full" :disabled="!cleanName">Continue</button>
+          <button class="btn-leaf mt-6 w-full" :disabled="!cleanName">Continue</button>
         </form>
 
         <!-- REGISTER: username -->
@@ -267,17 +267,17 @@ const bubble = computed(() => {
                   : 'Letters and numbers only, 3–20 characters.'
             }}
           </p>
-          <button class="btn-leaf mt-auto w-full" :disabled="avail !== 'ok'">Continue</button>
+          <button class="btn-leaf mt-6 w-full" :disabled="avail !== 'ok'">Continue</button>
         </form>
 
         <!-- REGISTER: pin + confirm -->
         <template v-else-if="screen === 'reg-pin'">
           <PinPad :key="'first'" ref="pad" color="leaf" @complete="onFirstPin" />
-          <p class="mt-4 min-h-6 text-center text-sm text-mute-2">Tip: 4 digits like 6166 or 7177</p>
+          <p class="mt-4 min-h-6 text-center text-sm text-mute-2 short:mt-2">Tip: 4 digits like 6166 or 7177</p>
         </template>
         <template v-else-if="screen === 'reg-confirm'">
           <PinPad :key="'confirm'" ref="pad" color="leaf" :disabled="busy" @complete="onConfirmPin" />
-          <p class="mt-4 min-h-6 text-center text-cherry">{{ error }}</p>
+          <p class="mt-4 min-h-6 text-center text-cherry short:mt-2">{{ error }}</p>
         </template>
       </div>
     </main>

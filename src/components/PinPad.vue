@@ -63,12 +63,12 @@ const KEYS = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'back']
       />
     </div>
 
-    <div class="mt-8 grid grid-cols-3 gap-3">
+    <div class="mt-8 grid grid-cols-3 gap-3 short:mt-4 short:gap-2">
       <template v-for="k in KEYS" :key="k">
         <span v-if="k === ''" />
         <button
           v-else-if="k === 'back'"
-          class="grid h-16 w-20 place-items-center rounded-2xl text-mute-2 transition active:scale-95 disabled:opacity-40"
+          class="grid h-16 w-20 short:h-12 place-items-center rounded-2xl text-mute-2 transition active:scale-95 disabled:opacity-40"
           :disabled="disabled || !pin.length"
           aria-label="Delete"
           @click="back"
@@ -77,7 +77,7 @@ const KEYS = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'back']
         </button>
         <button
           v-else
-          class="h-16 w-20 rounded-2xl border-2 border-b-4 border-line bg-card text-2xl font-black text-ink-strong transition-[transform,background-color] select-none hover:bg-card-2 active:translate-y-[2px] active:border-b-2 disabled:opacity-40"
+          class="h-16 w-20 short:h-12 rounded-2xl border-2 border-b-4 border-line bg-card text-2xl font-black text-ink-strong transition-[transform,background-color] select-none hover:bg-card-2 active:translate-y-[2px] active:border-b-2 disabled:opacity-40"
           :disabled="disabled"
           @click="press(k)"
         >

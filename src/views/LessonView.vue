@@ -27,6 +27,10 @@ const showScript = ref(false)
 const idx = LESSONS.findIndex((l) => l.id === props.id)
 const next = LESSONS[idx + 1]
 
+// No listening questions or answers yet: hides the answer sheet, the check bar and the Enter shortcut.
+// Set to true to bring them back.
+const showQuestions: boolean = false
+
 const player = ref<InstanceType<typeof AudioPlayer>>()
 const mode = ref<'answer' | 'key'>('answer')
 const pendingCheck = ref(false)
@@ -137,7 +141,7 @@ function doReset() {
 useEventListener(window, 'keydown', (e: KeyboardEvent) => {
   const el = e.target as HTMLElement
   if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA')) return
-  if (e.key === 'Enter') {
+  if (showQuestions && e.key === 'Enter') {
     e.preventDefault()
     if (showResult.value) showResult.value = false
     else if (mode.value === 'key') keyComplete.value && saveKey()
@@ -149,10 +153,10 @@ useEventListener(window, 'keydown', (e: KeyboardEvent) => {
 </script>
 
 <template>
-  <div v-if="lesson && progress" class="min-h-screen pb-44">
+  <div v-if="lesson && progress" class="min-h-dvh" :class="showQuestions ? 'pb-44' : 'pb-10'">
     <!-- Top bar -->
     <div class="sticky top-0 z-30 bg-bg/95 backdrop-blur">
-      <div class="mx-auto flex h-20 max-w-3xl items-center gap-4 px-4">
+      <div class="mx-auto flex h-20 max-w-3xl items-center gap-4 px-4 short:h-14">
         <RouterLink to="/" class="rounded-xl p-1 text-mute hover:text-mute-2" aria-label="Close lesson">
           <X :size="28" :stroke-width="3" />
         </RouterLink>
@@ -173,7 +177,7 @@ useEventListener(window, 'keydown', (e: KeyboardEvent) => {
 
     <main class="mx-auto max-w-3xl px-4">
       <!-- Heading -->
-      <div class="mt-4 flex flex-wrap items-center gap-3">
+      <div class="mt-4 flex flex-wrap items-center gap-3 short:mt-1">
         <h1 class="text-2xl font-black text-ink-strong sm:text-3xl">
           {{ mode === 'key' ? 'Set the answer key' : 'Listen and answer' }}
         </h1>
@@ -182,9 +186,9 @@ useEventListener(window, 'keydown', (e: KeyboardEvent) => {
       <p class="mt-1 text-mute-2">Lesson {{ lesson.number }} · {{ formatTime(lesson.duration) }}</p>
 
       <!-- Mascot + tip bubble -->
-      <div class="mt-6 flex items-end gap-3">
-        <Mascot :size="88" :mood="mode === 'key' ? 'wow' : 'happy'" class="shrink-0" />
-        <div class="relative mb-4 rounded-2xl border-2 border-line px-4 py-3 text-[15px] leading-snug text-ink">
+      <div class="mt-6 flex items-end gap-3 short:mt-3 short:items-center tiny:hidden">
+        <Mascot :size="88" :mood="mode === 'key' ? 'wow' : 'happy'" class="shrink-0 short:size-14" />
+        <div class="relative mb-4 rounded-2xl border-2 border-line px-4 py-3 text-[15px] leading-snug text-ink short:mb-0 short:px-3 short:py-2 short:text-[13px]">
           <span class="absolute top-1/2 -left-[9px] size-4 -translate-y-1/2 rotate-45 border-b-2 border-l-2 border-line bg-bg" />
           <template v-if="mode === 'key'">
             Tap the <span class="text-plum-dark">correct answers</span> from your book or teacher. I'll remember them,
@@ -195,7 +199,7 @@ useEventListener(window, 'keydown', (e: KeyboardEvent) => {
       </div>
 
       <!-- Player -->
-      <div class="panel mt-4 p-4 sm:p-6">
+      <div class="panel mt-4 p-4 sm:p-6 short:mt-3">
         <AudioPlayer
           ref="player"
           :src="lesson.src"
@@ -211,7 +215,7 @@ useEventListener(window, 'keydown', (e: KeyboardEvent) => {
       </div>
 
       <!-- Questions -->
-      <div class="mt-8">
+      <div v-if="showQuestions" class="mt-8">
         <AnswerSheet :lesson="lesson" :progress="progress" :mode="mode" />
       </div>
 
@@ -295,8 +299,10 @@ useEventListener(window, 'keydown', (e: KeyboardEvent) => {
       <div class="mt-6 flex flex-wrap items-center justify-between gap-3 text-sm text-mute">
         <span>
           <kbd class="rounded-md border-2 border-line px-1.5">Space</kbd> play ·
-          <kbd class="rounded-md border-2 border-line px-1.5">← →</kbd> 5s ·
-          <kbd class="rounded-md border-2 border-line px-1.5">Enter</kbd> check
+          <kbd class="rounded-md border-2 border-line px-1.5">← →</kbd> 5s
+          <template v-if="showQuestions">
+            · <kbd class="rounded-md border-2 border-line px-1.5">Enter</kbd> check
+          </template>
         </span>
         <button class="flex items-center gap-1.5 hover:text-cherry" @click="doReset">
           <Trash :size="14" /> {{ confirmReset ? 'Tap again to reset' : 'Reset lesson' }}
@@ -306,6 +312,7 @@ useEventListener(window, 'keydown', (e: KeyboardEvent) => {
 
     <!-- Footer -->
     <footer
+      v-if="showQuestions"
       class="fixed inset-x-0 bottom-0 z-40 border-t-2"
       :class="
         progress.checked && mode === 'answer'

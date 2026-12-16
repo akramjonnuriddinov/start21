@@ -97,7 +97,7 @@ async function doLogout() {
 </script>
 
 <template>
-  <div class="min-h-screen">
+  <div class="min-h-dvh">
     <header
       v-if="user && showNav"
       class="sticky top-0 z-30 border-b-2 border-line bg-bg/95 backdrop-blur"

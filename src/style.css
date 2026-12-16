@@ -1,6 +1,9 @@
 @import 'tailwindcss';
 
 @custom-variant dark (&:where(.dark, .dark *));
+/* Phone screens with the browser bars showing: tighten spacing so every button fits without scrolling. */
+@custom-variant short (@media (max-height: 760px));
+@custom-variant tiny (@media (max-height: 590px));
 
 /* ---------------------------------------------------------------
    Playful, chunky, bright. 3D buttons with a solid bottom edge.

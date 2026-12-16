@@ -319,7 +319,7 @@ defineExpose({ seek, toggle, current })
     </div>
 
     <!-- Tools -->
-    <div class="mt-6 flex flex-wrap items-center gap-2">
+    <div class="mt-6 flex flex-wrap items-center gap-2 short:mt-3">
       <button class="chip" :disabled="exam" title="Back 5 seconds (←)" @click="skip(-5)"><RotateCcw :size="16" :stroke-width="3" /> 5s</button>
       <button class="chip" :disabled="exam" title="Forward 5 seconds (→)" @click="skip(5)"><RotateCw :size="16" :stroke-width="3" /> 5s</button>
       <select

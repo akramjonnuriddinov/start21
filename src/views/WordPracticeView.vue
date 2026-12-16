@@ -147,9 +147,9 @@ useEventListener('keydown', (e: KeyboardEvent) => {
 </script>
 
 <template>
-  <div v-if="t" class="min-h-screen pb-40">
+  <div v-if="t" class="min-h-dvh pb-40 short:pb-24" :class="mode === 'quiz' && checked && !finished && 'short:pb-44'">
     <!-- top bar -->
-    <div class="mx-auto flex max-w-3xl items-center gap-4 px-4 pt-6">
+    <div class="mx-auto flex max-w-3xl items-center gap-4 px-4 pt-6 short:pt-3">
       <RouterLink :to="back" class="rounded-xl p-1 text-mute hover:text-mute-2" aria-label="Close">
         <X :size="28" :stroke-width="3" />
       </RouterLink>
@@ -163,12 +163,12 @@ useEventListener('keydown', (e: KeyboardEvent) => {
 
     <!-- ======== FLASHCARDS ======== -->
     <main v-if="mode === 'cards' && card && !finished" class="mx-auto max-w-xl px-4">
-      <h1 class="mt-6 text-2xl font-black text-ink-strong">Do you know this word?</h1>
+      <h1 class="mt-6 text-2xl font-black text-ink-strong short:mt-3 short:text-xl">Do you know this word?</h1>
       <p class="mt-1 text-mute-2">Tap the card to see the meaning.</p>
 
       <button
         :key="card.id"
-        class="animate-pop mt-6 flex min-h-72 w-full flex-col items-center justify-center rounded-3xl border-2 border-b-[6px] p-6 text-center transition"
+        class="animate-pop mt-6 flex min-h-72 short:mt-4 short:min-h-56 short:p-4 w-full flex-col items-center justify-center rounded-3xl border-2 border-b-[6px] p-6 text-center transition"
         :class="flipped ? `${t.border} ${t.tint}` : 'border-line bg-card hover:bg-card-2'"
         @click="flipped = !flipped"
       >
@@ -187,10 +187,10 @@ useEventListener('keydown', (e: KeyboardEvent) => {
 
     <!-- ======== QUIZ ======== -->
     <main v-else-if="mode === 'quiz' && q && !finished" class="mx-auto max-w-xl px-4">
-      <h1 class="mt-6 text-2xl font-black text-ink-strong">{{ PROMPT[q.kind] }}</h1>
+      <h1 class="mt-6 text-2xl font-black text-ink-strong short:mt-3 short:text-xl">{{ PROMPT[q.kind] }}</h1>
 
-      <div class="mt-6 flex items-end gap-3">
-        <Mascot :size="80" class="shrink-0" />
+      <div class="mt-6 flex items-end gap-3 short:mt-3">
+        <Mascot :size="80" class="shrink-0 short:size-14" />
         <div class="relative mb-3 flex items-center gap-2 rounded-2xl border-2 border-line px-4 py-3">
           <span class="absolute top-1/2 -left-[9px] size-4 -translate-y-1/2 rotate-45 border-b-2 border-l-2 border-line bg-bg" />
           <template v-if="q.kind === 'toUz'">
@@ -202,12 +202,12 @@ useEventListener('keydown', (e: KeyboardEvent) => {
         </div>
       </div>
 
-      <div class="mt-6 grid gap-3">
+      <div class="mt-6 grid gap-3 short:mt-3 short:gap-2">
         <button
           v-for="(o, n) in q.options"
           :key="o"
           :disabled="checked"
-          class="flex items-center gap-3 rounded-2xl border-2 border-b-4 px-4 py-3.5 text-left text-lg font-extrabold transition active:translate-y-[2px] active:border-b-2"
+          class="flex items-center gap-3 rounded-2xl border-2 border-b-4 px-4 py-3.5 text-left text-lg font-extrabold short:py-2 short:text-base transition active:translate-y-[2px] active:border-b-2"
           :class="
             checked && o === q.answer
               ? 'border-leaf bg-leaf-tint text-leaf-dark'
@@ -226,8 +226,8 @@ useEventListener('keydown', (e: KeyboardEvent) => {
     </main>
 
     <!-- ======== DONE ======== -->
-    <main v-else-if="finished" class="mx-auto flex max-w-md flex-col items-center px-4 pt-10 text-center">
-      <Mascot :size="140" :mood="good ? 'wow' : 'sad'" class="animate-pop" bob />
+    <main v-else-if="finished" class="mx-auto flex max-w-md flex-col items-center px-4 pt-10 text-center short:pt-4">
+      <Mascot :size="140" :mood="good ? 'wow' : 'sad'" class="animate-pop short:size-24" bob />
       <template v-if="mode === 'cards'">
         <h2 class="animate-pop mt-6 text-3xl font-black text-sun-dark">Deck done!</h2>
         <p class="mt-2 text-mute-2">You knew {{ knewCount }} of {{ deck.length }} cards.</p>
@@ -256,7 +256,7 @@ useEventListener('keydown', (e: KeyboardEvent) => {
           </p>
         </div>
       </template>
-      <div class="mt-8 flex w-full gap-3">
+      <div class="sticky bottom-0 mt-8 flex w-full gap-3 bg-bg pt-2 pb-4">
         <button class="btn-ghost flex-1" @click="restart"><RotateCcw :size="18" /> Again</button>
         <RouterLink :to="back" class="btn-leaf flex-1">Continue</RouterLink>
       </div>
@@ -274,7 +274,7 @@ useEventListener('keydown', (e: KeyboardEvent) => {
           : 'border-line bg-bg'
       "
     >
-      <div class="mx-auto flex min-h-28 max-w-3xl flex-wrap items-center justify-between gap-4 px-4 py-5">
+      <div class="mx-auto flex min-h-28 max-w-3xl flex-wrap items-center justify-between gap-4 px-4 py-5 short:min-h-0 short:gap-3 short:py-3">
         <template v-if="mode === 'cards'">
           <button class="btn-ghost flex-1 sm:flex-none" :disabled="!flipped" @click="rate(false)">Still learning</button>
           <button class="btn-leaf flex-1 sm:min-w-40 sm:flex-none" :disabled="!flipped" @click="rate(true)">I know it</button>
