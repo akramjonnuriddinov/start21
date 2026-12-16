@@ -135,9 +135,8 @@ const label = (id: string) => {
           class="group flex flex-col rounded-2xl border-2 border-b-4 border-line bg-card p-4 transition hover:bg-card-2 active:translate-y-[2px] active:border-b-2"
         >
           <div class="flex items-start gap-3">
-            <span class="grid size-14 shrink-0 place-items-center rounded-2xl text-white" :class="t.bg">
-              <span v-if="t.num" class="text-2xl font-black tabular-nums">{{ String(t.num).padStart(2, '0') }}</span>
-              <component :is="t.icon" v-else :size="28" :stroke-width="2.5" />
+            <span v-if="t.num" class="grid size-14 shrink-0 place-items-center rounded-2xl text-white" :class="t.bg">
+              <span class="text-2xl font-black tabular-nums">{{ String(t.num).padStart(2, '0') }}</span>
             </span>
             <div class="min-w-0 flex-1">
               <p v-if="t.num" class="text-xs tracking-wide uppercase" :class="t.text">{{ t.numLabel }} {{ t.num }}</p>

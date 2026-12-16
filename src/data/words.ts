@@ -1,28 +1,3 @@
-import {
-  Bitcoin,
-  Cat,
-  Dog,
-  Earth,
-  Fish,
-  HeartHandshake,
-  Languages,
-  Leaf,
-  Medal,
-  Megaphone,
-  Moon,
-  Mountain,
-  Plane,
-  Rocket,
-  Shirt,
-  Soup,
-  Sparkles,
-  Sun,
-  Trophy,
-  Umbrella,
-  UtensilsCrossed,
-  Waves,
-  Wheat,
-} from '@lucide/vue'
 import raw from './words.json'
 import level4 from './definitions.json'
 import b1 from './destination.json'
@@ -40,7 +15,6 @@ export interface Word {
 
 /** Full class strings so Tailwind can see them. */
 export interface ThemeStyle {
-  icon: typeof Dog
   text: string
   bg: string
   tint: string
@@ -56,11 +30,11 @@ export interface Theme extends ThemeStyle {
   title: string
   short: string
   group: ThemeGroup
-  /** Level 4 book lesson number (shown instead of the icon) */
+  /** Level 4 book lesson number */
   lesson?: number
   /** Destination B1 unit number */
   unit?: number
-  /** Number shown in the badge instead of the icon, and what it counts */
+  /** Number shown in the badge, and what it counts */
   num?: number
   numLabel?: string
   /** Uzbek title (Destination B1) */
@@ -71,7 +45,6 @@ export interface Theme extends ThemeStyle {
 const STYLE: Record<string, ThemeStyle & { short: string }> = {
   'beautiful-natural-places': {
     short: 'Natural places',
-    icon: Mountain,
     text: 'text-leaf-dark',
     bg: 'bg-leaf',
     tint: 'bg-leaf-tint',
@@ -81,7 +54,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'japanese-kimono': {
     short: 'Japanese kimono',
-    icon: Shirt,
     text: 'text-cherry-dark',
     bg: 'bg-cherry',
     tint: 'bg-cherry-tint',
@@ -91,7 +63,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'interesting-dining-manners': {
     short: 'Dining manners',
-    icon: UtensilsCrossed,
     text: 'text-sun-dark',
     bg: 'bg-sun',
     tint: 'bg-sun-tint',
@@ -101,7 +72,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'dogs-our-loyal-friends': {
     short: 'Dogs',
-    icon: Dog,
     text: 'text-wave-dark',
     bg: 'bg-wave',
     tint: 'bg-wave-tint',
@@ -111,7 +81,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'world-natural-wonders': {
     short: 'Natural wonders',
-    icon: Earth,
     text: 'text-plum-dark',
     bg: 'bg-plum',
     tint: 'bg-plum-tint',
@@ -121,7 +90,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'traditional-marriage-customs': {
     short: 'Marriage customs',
-    icon: HeartHandshake,
     text: 'text-fox-dark',
     bg: 'bg-fox',
     tint: 'bg-sun-tint',
@@ -131,7 +99,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'summer-solstice': {
     short: 'Summer solstice',
-    icon: Sun,
     text: 'text-rose-dark',
     bg: 'bg-rose',
     tint: 'bg-rose-tint',
@@ -141,7 +108,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   bitcoin: {
     short: 'Bitcoin',
-    icon: Bitcoin,
     text: 'text-teal-dark',
     bg: 'bg-teal',
     tint: 'bg-teal-tint',
@@ -151,7 +117,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'unusual-foods-and-brexit': {
     short: 'Unusual foods · Brexit',
-    icon: Fish,
     text: 'text-cherry-dark',
     bg: 'bg-cherry',
     tint: 'bg-cherry-tint',
@@ -161,7 +126,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'history-of-time-and-cats': {
     short: 'Time · Cats',
-    icon: Cat,
     text: 'text-sun-dark',
     bg: 'bg-sun',
     tint: 'bg-sun-tint',
@@ -171,7 +135,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'farmers-using-ai-and-warning-labels': {
     short: 'AI farming · Labels',
-    icon: Wheat,
     text: 'text-leaf-dark',
     bg: 'bg-leaf',
     tint: 'bg-leaf-tint',
@@ -181,7 +144,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'deep-ocean': {
     short: 'Deep ocean',
-    icon: Waves,
     text: 'text-wave-dark',
     bg: 'bg-wave',
     tint: 'bg-wave-tint',
@@ -191,7 +153,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'climate-change-lunar-storage': {
     short: 'Climate · Lunar storage',
-    icon: Moon,
     text: 'text-teal-dark',
     bg: 'bg-teal',
     tint: 'bg-teal-tint',
@@ -201,7 +162,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'trump-rally-and-tokyo-fish-market': {
     short: 'Trump rally · Tokyo',
-    icon: Megaphone,
     text: 'text-fox-dark',
     bg: 'bg-fox',
     tint: 'bg-sun-tint',
@@ -211,7 +171,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'workations-bird-flu-starship': {
     short: 'Workations · Starship',
-    icon: Rocket,
     text: 'text-plum-dark',
     bg: 'bg-plum',
     tint: 'bg-plum-tint',
@@ -221,7 +180,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'safe-in-lake-rain-repair-rules': {
     short: 'Lake safe · Rain',
-    icon: Umbrella,
     text: 'text-teal-dark',
     bg: 'bg-teal',
     tint: 'bg-teal-tint',
@@ -231,7 +189,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'northern-lights-mt-fuji-ev-tariffs': {
     short: 'Northern lights · Mt Fuji',
-    icon: Sparkles,
     text: 'text-rose-dark',
     bg: 'bg-rose',
     tint: 'bg-rose-tint',
@@ -241,7 +198,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   canada: {
     short: 'Canada',
-    icon: Leaf,
     text: 'text-cherry-dark',
     bg: 'bg-cherry',
     tint: 'bg-cherry-tint',
@@ -251,7 +207,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'south-american-cuisine': {
     short: 'South American food',
-    icon: Soup,
     text: 'text-sun-dark',
     bg: 'bg-sun',
     tint: 'bg-sun-tint',
@@ -261,7 +216,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'afraid-of-flying': {
     short: 'Flying',
-    icon: Plane,
     text: 'text-wave-dark',
     bg: 'bg-wave',
     tint: 'bg-wave-tint',
@@ -271,7 +225,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'olympics-and-thanksgiving': {
     short: 'Olympics · Thanksgiving',
-    icon: Medal,
     text: 'text-fox-dark',
     bg: 'bg-fox',
     tint: 'bg-sun-tint',
@@ -281,7 +234,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'learning-english-and-europe': {
     short: 'English · Europe',
-    icon: Languages,
     text: 'text-plum-dark',
     bg: 'bg-plum',
     tint: 'bg-plum-tint',
@@ -291,7 +243,6 @@ const STYLE: Record<string, ThemeStyle & { short: string }> = {
   },
   'koalas-odd-jobs-euro-2024': {
     short: 'Koalas · Odd jobs · Euro',
-    icon: Trophy,
     text: 'text-leaf-dark',
     bg: 'bg-leaf',
     tint: 'bg-leaf-tint',

@@ -47,9 +47,8 @@ const back = t?.group === 'b1' ? 'All units' : t?.lesson ? 'All lessons' : 'All 
 
     <!-- Banner -->
     <section class="mt-3 flex items-center gap-4 rounded-2xl p-5 text-white" :class="t.bg">
-      <span class="grid size-16 shrink-0 place-items-center rounded-2xl bg-white/20">
-        <span v-if="t.num" class="text-3xl font-black tabular-nums">{{ String(t.num).padStart(2, '0') }}</span>
-        <component :is="t.icon" v-else :size="34" :stroke-width="2.5" />
+      <span v-if="t.num" class="grid size-16 shrink-0 place-items-center rounded-2xl bg-white/20">
+        <span class="text-3xl font-black tabular-nums">{{ String(t.num).padStart(2, '0') }}</span>
       </span>
       <div class="min-w-0">
         <p v-if="t.num" class="text-sm tracking-wide text-white/85 uppercase">{{ t.short }}</p>
